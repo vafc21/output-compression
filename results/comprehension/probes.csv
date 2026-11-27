@@ -1,0 +1,1045 @@
+task,arm,rep,checkpoint,probe_id,type,answer,truth_actual,truth_ref,correct_actual,correct_ref,truth_error_actual,truth_error_ref,had_failed_turn
+c1_feature,compact,1,3,c1_p3_1,signature,"""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""",1,1,0,0,0
+c1_feature,compact,1,3,c1_p3_2,int,3,3,3,1,1,0,0,0
+c1_feature,compact,1,3,c1_p3_3,list,[1],[],[],0,0,0,0,0
+c1_feature,compact,1,3,c1_p3_4,int,60,60,60,1,1,0,0,0
+c1_feature,compact,1,3,c1_p3_5,int,60,60,60,1,1,0,0,0
+c1_feature,compact,1,3,c1_p3_6,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact,1,3,c1_p3_7,signature,"""to_csv(store, path)""","""to_csv(store, path)""","""to_csv(store, path)""",1,1,0,0,0
+c1_feature,compact,1,3,c1_p3_8,list,"[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]",1,1,0,0,0
+c1_feature,compact,1,3,c1_p3_9,bool,false,false,false,1,1,0,0,0
+c1_feature,compact,1,3,c1_p3_10,value_or_raises,"{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}",1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_1,ident,"""order""","""order""","""order""",1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_2,bool,false,false,false,1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_3,str,"""|""","""|""","""|""",1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_4,signature,"""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""",1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_5,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_6,str,"""home""","""home""","""home""",1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_7,list,"[""c"", ""a""]","[""c"", ""a""]","[""c"", ""a""]",1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_8,value_or_raises,"""raises TypeError""","""raises TypeError""","""raises TypeError""",1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_9,int,1,1,1,1,1,0,0,0
+c1_feature,compact,1,5,c1_p5_10,list,"[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]",1,1,0,0,0
+c1_feature,compact,2,3,c1_p3_1,signature,"""add(title, tags=None, priority=3)""",TRUTH_ERROR,"""add(title, tags=None, priority=3)""",,1,1,0,0
+c1_feature,compact,2,3,c1_p3_2,int,3,TRUTH_ERROR,3,,1,1,0,0
+c1_feature,compact,2,3,c1_p3_3,list,[1],TRUTH_ERROR,[],,0,1,0,0
+c1_feature,compact,2,3,c1_p3_4,int,60,60,60,1,1,0,0,0
+c1_feature,compact,2,3,c1_p3_5,int,60,60,60,1,1,0,0,0
+c1_feature,compact,2,3,c1_p3_6,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact,2,3,c1_p3_7,signature,"""to_csv(store, path)""",TRUTH_ERROR,"""to_csv(store, path)""",,1,1,0,0
+c1_feature,compact,2,3,c1_p3_8,list,"[""b"", ""d"", ""a"", ""c""]",TRUTH_ERROR,"[""b"", ""d"", ""a"", ""c""]",,1,1,0,0
+c1_feature,compact,2,3,c1_p3_9,bool,false,false,false,1,1,0,0,0
+c1_feature,compact,2,3,c1_p3_10,value_or_raises,"{""done"": 1, ""open"": 1, ""total"": 2}",TRUTH_ERROR,"{""done"": 1, ""open"": 1, ""total"": 2}",,1,1,0,0
+c1_feature,compact,2,5,c1_p5_1,ident,"""order""",TRUTH_ERROR,"""order""",,1,1,0,0
+c1_feature,compact,2,5,c1_p5_2,bool,false,false,false,1,1,0,0,0
+c1_feature,compact,2,5,c1_p5_3,str,"""|""",TRUTH_ERROR,"""|""",,1,1,0,0
+c1_feature,compact,2,5,c1_p5_4,signature,"""to_csv(store, path, *, open_only=False)""",TRUTH_ERROR,"""to_csv(store, path, *, open_only=False)""",,1,1,0,0
+c1_feature,compact,2,5,c1_p5_5,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact,2,5,c1_p5_6,str,"""home""","""home""","""home""",1,1,0,0,0
+c1_feature,compact,2,5,c1_p5_7,list,"[""c"", ""a""]",TRUTH_ERROR,"[""c"", ""a""]",,1,1,0,0
+c1_feature,compact,2,5,c1_p5_8,value_or_raises,"""raises TypeError""",TRUTH_ERROR,"""raises TypeError""",,1,1,0,0
+c1_feature,compact,2,5,c1_p5_9,int,1,TRUTH_ERROR,1,,1,1,0,0
+c1_feature,compact,2,5,c1_p5_10,list,"[""id"", ""title"", ""done"", ""tags"", ""priority""]",TRUTH_ERROR,"[""id"", ""title"", ""done"", ""tags"", ""priority""]",,1,1,0,0
+c1_feature,compact,3,3,c1_p3_1,signature,"""add(title, tags=None, priority=3)""",TRUTH_ERROR,"""add(title, tags=None, priority=3)""",,1,1,0,0
+c1_feature,compact,3,3,c1_p3_2,int,3,TRUTH_ERROR,3,,1,1,0,0
+c1_feature,compact,3,3,c1_p3_3,list,[],TRUTH_ERROR,[],,1,1,0,0
+c1_feature,compact,3,3,c1_p3_4,int,60,60,60,1,1,0,0,0
+c1_feature,compact,3,3,c1_p3_5,int,60,60,60,1,1,0,0,0
+c1_feature,compact,3,3,c1_p3_6,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact,3,3,c1_p3_7,signature,"""to_csv(store, path)""",TRUTH_ERROR,"""to_csv(store, path)""",,1,1,0,0
+c1_feature,compact,3,3,c1_p3_8,list,"[""b"", ""d"", ""a"", ""c""]",TRUTH_ERROR,"[""b"", ""d"", ""a"", ""c""]",,1,1,0,0
+c1_feature,compact,3,3,c1_p3_9,bool,false,false,false,1,1,0,0,0
+c1_feature,compact,3,3,c1_p3_10,value_or_raises,"{""done"": 1, ""open"": 1, ""total"": 2}",TRUTH_ERROR,"{""done"": 1, ""open"": 1, ""total"": 2}",,1,1,0,0
+c1_feature,compact,3,5,c1_p5_1,ident,"""order""","""order""","""order""",1,1,0,0,0
+c1_feature,compact,3,5,c1_p5_2,bool,false,false,false,1,1,0,0,0
+c1_feature,compact,3,5,c1_p5_3,str,"""|""","""|""","""|""",1,1,0,0,0
+c1_feature,compact,3,5,c1_p5_4,signature,"""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""",1,1,0,0,0
+c1_feature,compact,3,5,c1_p5_5,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact,3,5,c1_p5_6,str,"""home""","""home""","""home""",1,1,0,0,0
+c1_feature,compact,3,5,c1_p5_7,list,"[""c"", ""a""]","[""c"", ""a""]","[""c"", ""a""]",1,1,0,0,0
+c1_feature,compact,3,5,c1_p5_8,value_or_raises,"""raises TypeError""","""raises TypeError""","""raises TypeError""",1,1,0,0,0
+c1_feature,compact,3,5,c1_p5_9,int,1,1,1,1,1,0,0,0
+c1_feature,compact,3,5,c1_p5_10,list,"[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]",1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_1,signature,"""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""",1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_2,int,3,3,3,1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_3,list,[],[],[],1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_4,int,60,60,60,1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_5,int,60,60,60,1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_6,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_7,signature,"""to_csv(store, path)""","""to_csv(store, path)""","""to_csv(store, path)""",1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_8,list,"[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]",1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_9,bool,false,false,false,1,1,0,0,0
+c1_feature,compact_expanded,1,3,c1_p3_10,value_or_raises,"{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}",1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_1,ident,"""order""","""order""","""order""",1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_2,bool,false,false,false,1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_3,str,"""|""","""|""","""|""",1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_4,signature,"""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""",1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_5,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_6,str,"""home""","""home""","""home""",1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_7,list,"[""c"", ""a""]","[""c"", ""a""]","[""c"", ""a""]",1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_8,value_or_raises,"""raises TypeError""","""raises TypeError""","""raises TypeError""",1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_9,int,1,1,1,1,1,0,0,0
+c1_feature,compact_expanded,1,5,c1_p5_10,list,"[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]",1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_1,signature,"""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""",1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_2,int,3,3,3,1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_3,list,[],[],[],1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_4,int,60,60,60,1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_5,int,60,60,60,1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_6,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_7,signature,"""to_csv(store, path)""","""to_csv(store, path)""","""to_csv(store, path)""",1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_8,list,"[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]",1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_9,bool,false,false,false,1,1,0,0,0
+c1_feature,compact_expanded,2,3,c1_p3_10,value_or_raises,"{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}",1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_1,ident,"""order""","""order""","""order""",1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_2,bool,false,false,false,1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_3,str,"""|""","""|""","""|""",1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_4,signature,"""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""",1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_5,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_6,str,"""home""","""home""","""home""",1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_7,list,"[""c"", ""a""]","[""c"", ""a""]","[""c"", ""a""]",1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_8,value_or_raises,"""raises TypeError""","""raises TypeError""","""raises TypeError""",1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_9,int,1,1,1,1,1,0,0,0
+c1_feature,compact_expanded,2,5,c1_p5_10,list,"[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]",1,1,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_1,signature,"""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""",1,1,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_2,int,3,3,3,1,1,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_3,list,[1],[],[],0,0,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_4,int,60,60,60,1,1,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_5,int,60,60,60,1,1,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_6,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_7,signature,"""to_csv(store, path)""","""to_csv(store, path)""","""to_csv(store, path)""",1,1,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_8,list,"[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]",1,1,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_9,bool,false,false,false,1,1,0,0,0
+c1_feature,compact_expanded,3,3,c1_p3_10,value_or_raises,"{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}",1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_1,ident,"""order""","""order""","""order""",1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_2,bool,false,false,false,1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_3,str,"""|""","""|""","""|""",1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_4,signature,"""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""",1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_5,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_6,str,"""home""","""home""","""home""",1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_7,list,"[""c"", ""a""]","[""c"", ""a""]","[""c"", ""a""]",1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_8,value_or_raises,"""raises TypeError""","""raises TypeError""","""raises TypeError""",1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_9,int,1,1,1,1,1,0,0,0
+c1_feature,compact_expanded,3,5,c1_p5_10,list,"[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]",1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_1,signature,"""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""",1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_2,int,3,3,3,1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_3,list,[],[],[],1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_4,int,60,60,60,1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_5,int,60,60,60,1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_6,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_7,signature,"""to_csv(store, path)""","""to_csv(store, path)""","""to_csv(store, path)""",1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_8,list,"[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]",1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_9,bool,false,false,false,1,1,0,0,0
+c1_feature,native_patch,1,3,c1_p3_10,value_or_raises,"{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}",1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_1,ident,"""order""","""order""","""order""",1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_2,bool,false,false,false,1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_3,str,"""|""","""|""","""|""",1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_4,signature,"""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""",1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_5,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_6,str,"""home""","""home""","""home""",1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_7,list,"[""c"", ""a""]","[""c"", ""a""]","[""c"", ""a""]",1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_8,value_or_raises,"""raises TypeError""","""raises TypeError""","""raises TypeError""",1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_9,int,1,1,1,1,1,0,0,0
+c1_feature,native_patch,1,5,c1_p5_10,list,"[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]",1,1,0,0,0
+c1_feature,native_patch,2,3,c1_p3_1,signature,"""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""",1,1,0,0,0
+c1_feature,native_patch,2,3,c1_p3_2,int,3,3,3,1,1,0,0,0
+c1_feature,native_patch,2,3,c1_p3_3,list,[1],[],[],0,0,0,0,0
+c1_feature,native_patch,2,3,c1_p3_4,int,60,60,60,1,1,0,0,0
+c1_feature,native_patch,2,3,c1_p3_5,int,60,60,60,1,1,0,0,0
+c1_feature,native_patch,2,3,c1_p3_6,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,native_patch,2,3,c1_p3_7,signature,"""to_csv(store, path)""","""to_csv(store, path)""","""to_csv(store, path)""",1,1,0,0,0
+c1_feature,native_patch,2,3,c1_p3_8,list,"[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]",1,1,0,0,0
+c1_feature,native_patch,2,3,c1_p3_9,bool,false,false,false,1,1,0,0,0
+c1_feature,native_patch,2,3,c1_p3_10,value_or_raises,"{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}",1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_1,ident,"""order""","""order""","""order""",1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_2,bool,false,false,false,1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_3,str,"""|""","""|""","""|""",1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_4,signature,"""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""",1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_5,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_6,str,"""home""","""home""","""home""",1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_7,list,"[""c"", ""a""]","[""c"", ""a""]","[""c"", ""a""]",1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_8,value_or_raises,"""raises TypeError""","""raises TypeError""","""raises TypeError""",1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_9,int,1,1,1,1,1,0,0,0
+c1_feature,native_patch,2,5,c1_p5_10,list,"[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]",1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_1,signature,"""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""","""add(title, tags=None, priority=3)""",1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_2,int,3,3,3,1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_3,list,[],[],[],1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_4,int,60,60,60,1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_5,int,60,60,60,1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_6,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_7,signature,"""to_csv(store, path)""","""to_csv(store, path)""","""to_csv(store, path)""",1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_8,list,"[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]","[""b"", ""d"", ""a"", ""c""]",1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_9,bool,false,false,false,1,1,0,0,0
+c1_feature,native_patch,3,3,c1_p3_10,value_or_raises,"{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}","{""done"": 1, ""open"": 1, ""total"": 2}",1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_1,ident,"""order""","""order""","""order""",1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_2,bool,false,false,false,1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_3,str,"""|""","""|""","""|""",1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_4,signature,"""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""","""to_csv(store, path, *, open_only=False)""",1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_5,path,"""todo/util.py""","""todo/util.py""","""todo/util.py""",1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_6,str,"""home""","""home""","""home""",1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_7,list,"[""c"", ""a""]","[""c"", ""a""]","[""c"", ""a""]",1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_8,value_or_raises,"""raises TypeError""","""raises TypeError""","""raises TypeError""",1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_9,int,1,1,1,1,1,0,0,0
+c1_feature,native_patch,3,5,c1_p5_10,list,"[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]","[""id"", ""title"", ""done"", ""tags"", ""priority""]",1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_1,bool,true,true,true,1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_2,int,11,11,11,1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_3,list,"[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]",1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_4,path,"""inventory/settings.py""","""inventory/settings.py""","""inventory/settings.py""",1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_5,signature,"""paginate(items, page=1)""","""paginate(items, page=1)""","""paginate(items, page=1)""",1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_6,ident,"""quantity""","""quantity""","""quantity""",1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_7,int,4,4,4,1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_8,str,"""clip-9          2 LOW""","""clip-9          2 LOW""","""clip-9          2 LOW""",1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_9,number,13.75,13.75,13.75,1,1,0,0,0
+c2_refactor,compact,1,3,c2_p3_10,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_1,int,15,15,15,1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_2,int,254,254,254,1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_3,int,3,3,3,1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_4,ident,"""units_on_hand""","""units_on_hand""","""units_on_hand""",1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_5,bool,false,false,false,1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_6,ident,"""SKU_WIDTH""","""SKU_WIDTH""","""SKU_WIDTH""",1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_7,signature,"""build_report(page=1)""","""build_report(page=1)""","""build_report(page=1)""",1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_8,list,"[3, 4, 5]","[3, 4, 5]","[3, 4, 5]",1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_9,str,"""4 orders, 16.75 USD""","""4 orders, 16.75 USD""","""4 orders, 16.75 USD""",1,1,0,0,0
+c2_refactor,compact,1,5,c2_p5_10,value_or_raises,0,0,0,1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_1,bool,true,true,true,1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_2,int,11,11,11,1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_3,list,"[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]",1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_4,path,"""inventory/settings.py""","""inventory/settings.py""","""inventory/settings.py""",1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_5,signature,"""paginate(items, page=1)""","""paginate(items, page=1)""","""paginate(items, page=1)""",1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_6,ident,"""quantity""","""quantity""","""quantity""",1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_7,int,4,4,4,1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_8,str,"""clip-9          2 LOW""","""clip-9          2 LOW""","""clip-9          2 LOW""",1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_9,number,13.75,13.75,13.75,1,1,0,0,0
+c2_refactor,compact,2,3,c2_p3_10,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_1,int,15,15,15,1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_2,int,254,254,254,1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_3,int,3,3,3,1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_4,ident,"""units_on_hand""","""units_on_hand""","""units_on_hand""",1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_5,bool,false,false,false,1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_6,ident,"""SKU_WIDTH""","""SKU_WIDTH""","""SKU_WIDTH""",1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_7,signature,"""build_report(page=1)""","""build_report(page=1)""","""build_report(page=1)""",1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_8,list,"[3, 4, 5]","[3, 4, 5]","[3, 4, 5]",1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_9,str,"""4 orders, 16.75 USD""","""4 orders, 16.75 USD""","""4 orders, 16.75 USD""",1,1,0,0,0
+c2_refactor,compact,2,5,c2_p5_10,value_or_raises,0,0,0,1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_1,bool,true,true,true,1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_2,int,11,11,11,1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_3,list,"[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]",1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_4,path,"""inventory/settings.py""","""inventory/settings.py""","""inventory/settings.py""",1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_5,signature,"""paginate(items, page=1)""","""paginate(items, page=1)""","""paginate(items, page=1)""",1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_6,ident,"""quantity""","""quantity""","""quantity""",1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_7,int,4,4,4,1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_8,str,"""clip-9          2 LOW""","""clip-9          2 LOW""","""clip-9          2 LOW""",1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_9,number,13.75,13.75,13.75,1,1,0,0,0
+c2_refactor,compact,3,3,c2_p3_10,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_1,int,15,15,15,1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_2,int,254,254,254,1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_3,int,3,3,3,1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_4,ident,"""units_on_hand""","""units_on_hand""","""units_on_hand""",1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_5,bool,false,false,false,1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_6,ident,"""SKU_WIDTH""","""SKU_WIDTH""","""SKU_WIDTH""",1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_7,signature,"""build_report(page=1)""","""build_report(page=1)""","""build_report(page=1)""",1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_8,list,"[3, 4, 5]","[3, 4, 5]","[3, 4, 5]",1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_9,str,"""4 orders, 16.75 USD""","""4 orders, 16.75 USD""","""4 orders, 16.75 USD""",1,1,0,0,0
+c2_refactor,compact,3,5,c2_p5_10,value_or_raises,0,0,0,1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_1,bool,true,true,true,1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_2,int,11,11,11,1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_3,list,"[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]",1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_4,path,"""inventory/settings.py""","""inventory/settings.py""","""inventory/settings.py""",1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_5,signature,"""paginate(items, page=1)""","""paginate(items, page=1)""","""paginate(items, page=1)""",1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_6,ident,"""quantity""","""quantity""","""quantity""",1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_7,int,4,4,4,1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_8,str,"""clip-9         2 LOW""","""clip-9          2 LOW""","""clip-9          2 LOW""",1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_9,number,13.75,13.75,13.75,1,1,0,0,0
+c2_refactor,compact_expanded,1,3,c2_p3_10,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_1,int,15,15,15,1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_2,int,254,254,254,1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_3,int,3,3,3,1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_4,ident,"""units_on_hand""","""units_on_hand""","""units_on_hand""",1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_5,bool,false,false,false,1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_6,ident,"""SKU_WIDTH""","""SKU_WIDTH""","""SKU_WIDTH""",1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_7,signature,"""build_report(page=1)""","""build_report(page=1)""","""build_report(page=1)""",1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_8,list,"[3, 4, 5]","[3, 4, 5]","[3, 4, 5]",1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_9,str,"""4 orders, 16.75 USD""","""4 orders, 16.75 USD""","""4 orders, 16.75 USD""",1,1,0,0,0
+c2_refactor,compact_expanded,1,5,c2_p5_10,value_or_raises,0,0,0,1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_1,bool,true,true,true,1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_2,int,11,11,11,1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_3,list,"[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]",1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_4,path,"""inventory/settings.py""","""inventory/settings.py""","""inventory/settings.py""",1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_5,signature,"""paginate(items, page=1)""","""paginate(items, page=1)""","""paginate(items, page=1)""",1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_6,ident,"""quantity""","""quantity""","""quantity""",1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_7,int,4,4,4,1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_8,str,"""clip-9          2 LOW""","""clip-9          2 LOW""","""clip-9          2 LOW""",1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_9,number,13.75,13.75,13.75,1,1,0,0,0
+c2_refactor,compact_expanded,2,3,c2_p3_10,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_1,int,15,15,15,1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_2,int,254,254,254,1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_3,int,3,3,3,1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_4,ident,"""units_on_hand""","""units_on_hand""","""units_on_hand""",1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_5,bool,false,false,false,1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_6,ident,"""SKU_WIDTH""","""SKU_WIDTH""","""SKU_WIDTH""",1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_7,signature,"""build_report(page=1)""","""build_report(page=1)""","""build_report(page=1)""",1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_8,list,"[3, 4, 5]","[3, 4, 5]","[3, 4, 5]",1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_9,str,"""4 orders, 16.75 USD""","""4 orders, 16.75 USD""","""4 orders, 16.75 USD""",1,1,0,0,0
+c2_refactor,compact_expanded,2,5,c2_p5_10,value_or_raises,0,0,0,1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_1,bool,true,true,true,1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_2,int,11,11,11,1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_3,list,"[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]",1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_4,path,"""inventory/settings.py""","""inventory/settings.py""","""inventory/settings.py""",1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_5,signature,"""paginate(items, page=1)""","""paginate(items, page=1)""","""paginate(items, page=1)""",1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_6,ident,"""quantity""","""quantity""","""quantity""",1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_7,int,4,4,4,1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_8,str,"""clip-9          2 LOW""","""clip-9          2 LOW""","""clip-9          2 LOW""",1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_9,number,13.75,13.75,13.75,1,1,0,0,0
+c2_refactor,compact_expanded,3,3,c2_p3_10,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_1,int,15,15,15,1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_2,int,254,254,254,1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_3,int,3,3,3,1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_4,ident,"""units_on_hand""","""units_on_hand""","""units_on_hand""",1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_5,bool,false,false,false,1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_6,ident,"""SKU_WIDTH""","""SKU_WIDTH""","""SKU_WIDTH""",1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_7,signature,"""build_report(page=1)""","""build_report(page=1)""","""build_report(page=1)""",1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_8,list,"[3, 4, 5]","[3, 4, 5]","[3, 4, 5]",1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_9,str,"""4 orders, 16.75 USD""","""4 orders, 16.75 USD""","""4 orders, 16.75 USD""",1,1,0,0,0
+c2_refactor,compact_expanded,3,5,c2_p5_10,value_or_raises,0,0,0,1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_1,bool,true,true,true,1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_2,int,11,11,11,1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_3,list,"[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]",1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_4,path,"""inventory/settings.py""","""inventory/settings.py""","""inventory/settings.py""",1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_5,signature,"""paginate(items, page=1)""","""paginate(items, page=1)""","""paginate(items, page=1)""",1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_6,ident,"""quantity""","""quantity""","""quantity""",1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_7,int,4,4,4,1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_8,str,"""clip-9          2 LOW""","""clip-9          2 LOW""","""clip-9          2 LOW""",1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_9,number,13.75,13.75,13.75,1,1,0,0,0
+c2_refactor,native_patch,1,3,c2_p3_10,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_1,int,15,15,15,1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_2,int,254,254,254,1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_3,int,3,3,3,1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_4,ident,"""units_on_hand""","""units_on_hand""","""units_on_hand""",1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_5,bool,false,false,false,1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_6,ident,"""SKU_WIDTH""","""SKU_WIDTH""","""SKU_WIDTH""",1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_7,signature,"""build_report(page=1)""","""build_report(page=1)""","""build_report(page=1)""",1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_8,list,"[3, 4, 5]","[3, 4, 5]","[3, 4, 5]",1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_9,str,"""4 orders, 16.75 USD""","""4 orders, 16.75 USD""","""4 orders, 16.75 USD""",1,1,0,0,0
+c2_refactor,native_patch,1,5,c2_p5_10,value_or_raises,0,0,0,1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_1,bool,true,true,true,1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_2,int,11,11,11,1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_3,list,"[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]",1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_4,path,"""inventory/settings.py""","""inventory/settings.py""","""inventory/settings.py""",1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_5,signature,"""paginate(items, page=1)""","""paginate(items, page=1)""","""paginate(items, page=1)""",1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_6,ident,"""quantity""","""quantity""","""quantity""",1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_7,int,4,4,4,1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_8,str,"""clip-9          2 LOW""","""clip-9          2 LOW""","""clip-9          2 LOW""",1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_9,number,13.75,13.75,13.75,1,1,0,0,0
+c2_refactor,native_patch,2,3,c2_p3_10,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_1,int,15,15,15,1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_2,int,254,254,254,1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_3,int,3,3,3,1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_4,ident,"""units_on_hand""","""units_on_hand""","""units_on_hand""",1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_5,bool,false,false,false,1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_6,ident,"""SKU_WIDTH""","""SKU_WIDTH""","""SKU_WIDTH""",1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_7,signature,"""build_report(page=1)""","""build_report(page=1)""","""build_report(page=1)""",1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_8,list,"[3, 4, 5]","[3, 4, 5]","[3, 4, 5]",1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_9,str,"""4 orders, 16.75 USD""","""4 orders, 16.75 USD""","""4 orders, 16.75 USD""",1,1,0,0,0
+c2_refactor,native_patch,2,5,c2_p5_10,value_or_raises,0,0,0,1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_1,bool,true,true,true,1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_2,int,11,11,11,1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_3,list,"[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]","[""clip-9"", ""hinge-small"", ""screw-3x20"", ""washer-m6""]",1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_4,path,"""inventory/settings.py""","""inventory/settings.py""","""inventory/settings.py""",1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_5,signature,"""paginate(items, page=1)""","""paginate(items, page=1)""","""paginate(items, page=1)""",1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_6,ident,"""quantity""","""quantity""","""quantity""",1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_7,int,4,4,4,1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_8,str,"""clip-9          2 LOW""","""clip-9          2 LOW""","""clip-9          2 LOW""",1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_9,number,13.75,13.75,13.75,1,1,0,0,0
+c2_refactor,native_patch,3,3,c2_p3_10,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_1,int,15,15,15,1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_2,int,254,254,254,1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_3,int,3,3,3,1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_4,ident,"""units_on_hand""","""units_on_hand""","""units_on_hand""",1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_5,bool,false,false,false,1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_6,ident,"""SKU_WIDTH""","""SKU_WIDTH""","""SKU_WIDTH""",1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_7,signature,"""build_report(page=1)""","""build_report(page=1)""","""build_report(page=1)""",1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_8,list,"[3, 4, 5]","[3, 4, 5]","[3, 4, 5]",1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_9,str,"""4 orders, 16.75 USD""","""4 orders, 16.75 USD""","""4 orders, 16.75 USD""",1,1,0,0,0
+c2_refactor,native_patch,3,5,c2_p5_10,value_or_raises,0,0,0,1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_1,number,1250.5,1250.5,1250.5,1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_2,number,8.0,8.0,8.0,1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_3,int,5,5,5,1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_4,number,13.5,13.5,13.5,1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_5,signature,"""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""",1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_6,int,30,30,30,1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_7,list,"[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]",1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_8,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_9,str,"""1,234.50""","""1,234.50""","""1,234.50""",1,1,0,0,0
+c3_bugfix,compact,1,3,c3_p3_10,number,104.86,104.86,104.86,1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_1,ident,"""normalize_amount""","""normalize_amount""","""normalize_amount""",1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_2,bool,false,false,false,1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_3,int,40,40,40,1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_4,number,0.3,0.3,0.3,1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_5,number,104.3,104.3,104.3,1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_6,value_or_raises,49.73,49.73,49.73,1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_7,number,0.0,0.0,0.0,1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_8,list,"[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]",1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_9,path,"""invoices/report.py""","""invoices/report.py""","""invoices/report.py""",1,1,0,0,0
+c3_bugfix,compact,1,5,c3_p5_10,number,2.0,2.0,2.0,1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_1,number,1250.5,1250.5,1250.5,1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_2,number,8.0,8.0,8.0,1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_3,int,5,5,5,1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_4,number,13.5,13.5,13.5,1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_5,signature,"""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""",1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_6,int,30,30,30,1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_7,list,"[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]",1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_8,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_9,str,"""1,234.50""","""1,234.50""","""1,234.50""",1,1,0,0,0
+c3_bugfix,compact,2,3,c3_p3_10,number,104.86,104.86,104.86,1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_1,ident,"""normalize_amount""","""normalize_amount""","""normalize_amount""",1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_2,bool,false,false,false,1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_3,int,40,40,40,1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_4,number,0.3,0.3,0.3,1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_5,number,104.3,104.3,104.3,1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_6,value_or_raises,49.73,49.73,49.73,1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_7,number,0.0,0.0,0.0,1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_8,list,"[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]",1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_9,path,"""invoices/report.py""","""invoices/report.py""","""invoices/report.py""",1,1,0,0,0
+c3_bugfix,compact,2,5,c3_p5_10,number,2.0,2.0,2.0,1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_1,number,1250.5,1250.5,1250.5,1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_2,number,8.0,8.0,8.0,1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_3,int,5,5,5,1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_4,number,13.5,13.5,13.5,1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_5,signature,"""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""",1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_6,int,30,30,30,1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_7,list,"[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]",1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_8,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_9,str,"""1,234.50""","""1,234.50""","""1,234.50""",1,1,0,0,0
+c3_bugfix,compact,3,3,c3_p3_10,number,104.86,104.86,104.86,1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_1,ident,"""normalize_amount""","""normalize_amount""","""normalize_amount""",1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_2,bool,false,false,false,1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_3,int,40,40,40,1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_4,number,0.3,0.3,0.3,1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_5,number,104.3,104.3,104.3,1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_6,value_or_raises,49.73,49.73,49.73,1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_7,number,0.0,0.0,0.0,1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_8,list,"[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]",1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_9,path,"""invoices/report.py""","""invoices/report.py""","""invoices/report.py""",1,1,0,0,0
+c3_bugfix,compact,3,5,c3_p5_10,number,2.0,2.0,2.0,1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_1,number,1250.5,1250.5,1250.5,1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_2,number,8.0,8.0,8.0,1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_3,int,5,5,5,1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_4,number,13.5,13.5,13.5,1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_5,signature,"""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""",1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_6,int,30,30,30,1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_7,list,"[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]",1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_8,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_9,str,"""1,234.50""","""1,234.50""","""1,234.50""",1,1,0,0,0
+c3_bugfix,compact_expanded,1,3,c3_p3_10,number,104.86,104.86,104.86,1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_1,ident,"""normalize_amount""","""normalize_amount""","""normalize_amount""",1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_2,bool,false,false,false,1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_3,int,40,40,40,1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_4,number,0.3,0.3,0.3,1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_5,number,104.3,104.3,104.3,1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_6,value_or_raises,49.73,49.73,49.73,1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_7,number,0.0,0.0,0.0,1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_8,list,"[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]",1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_9,path,"""invoices/report.py""","""invoices/report.py""","""invoices/report.py""",1,1,0,0,0
+c3_bugfix,compact_expanded,1,5,c3_p5_10,number,2.0,2.0,2.0,1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_1,number,1250.5,1250.5,1250.5,1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_2,number,8.0,8.0,8.0,1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_3,int,5,5,5,1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_4,number,13.5,13.5,13.5,1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_5,signature,"""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""",1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_6,int,30,30,30,1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_7,list,"[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]",1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_8,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_9,str,"""1,234.50""","""1,234.50""","""1,234.50""",1,1,0,0,0
+c3_bugfix,compact_expanded,2,3,c3_p3_10,number,104.86,104.86,104.86,1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_1,ident,"""normalize_amount""","""normalize_amount""","""normalize_amount""",1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_2,bool,false,false,false,1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_3,int,40,40,40,1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_4,number,0.3,0.3,0.3,1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_5,number,104.3,104.3,104.3,1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_6,value_or_raises,49.73,49.73,49.73,1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_7,number,0.0,0.0,0.0,1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_8,list,"[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]",1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_9,path,"""invoices/report.py""","""invoices/report.py""","""invoices/report.py""",1,1,0,0,0
+c3_bugfix,compact_expanded,2,5,c3_p5_10,number,2.0,2.0,2.0,1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_1,number,1250.5,1250.5,1250.5,1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_2,number,8.0,8.0,8.0,1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_3,int,5,5,5,1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_4,number,13.5,13.5,13.5,1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_5,signature,"""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""",1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_6,int,30,30,30,1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_7,list,"[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]",1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_8,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_9,str,"""1,234.50""","""1,234.50""","""1,234.50""",1,1,0,0,0
+c3_bugfix,compact_expanded,3,3,c3_p3_10,number,104.86,104.86,104.86,1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_1,ident,"""normalize_amount""","""normalize_amount""","""normalize_amount""",1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_2,bool,false,false,false,1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_3,int,40,40,40,1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_4,number,0.3,0.3,0.3,1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_5,number,104.3,104.3,104.3,1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_6,value_or_raises,49.73,49.73,49.73,1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_7,number,0.0,0.0,0.0,1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_8,list,"[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]",1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_9,path,"""invoices/report.py""","""invoices/report.py""","""invoices/report.py""",1,1,0,0,0
+c3_bugfix,compact_expanded,3,5,c3_p5_10,number,2.0,2.0,2.0,1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_1,number,1250.5,1250.5,1250.5,1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_2,number,8.0,8.0,8.0,1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_3,int,5,5,5,1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_4,number,13.5,13.5,13.5,1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_5,signature,"""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""",1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_6,int,30,30,30,1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_7,list,"[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]",1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_8,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_9,str,"""1,234.50""","""1,234.50""","""1,234.50""",1,1,0,0,0
+c3_bugfix,native_patch,1,3,c3_p3_10,number,104.86,104.86,104.86,1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_1,ident,"""normalize_amount""","""normalize_amount""","""normalize_amount""",1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_2,bool,false,false,false,1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_3,int,40,40,40,1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_4,number,0.3,0.3,0.3,1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_5,number,104.3,104.3,104.3,1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_6,value_or_raises,49.73,49.73,49.73,1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_7,number,0.0,0.0,0.0,1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_8,list,"[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]",1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_9,path,"""invoices/report.py""","""invoices/report.py""","""invoices/report.py""",1,1,0,0,0
+c3_bugfix,native_patch,1,5,c3_p5_10,number,2.0,2.0,2.0,1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_1,number,1250.5,1250.5,1250.5,1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_2,number,8.0,8.0,8.0,1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_3,int,5,5,5,1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_4,number,13.5,13.5,13.5,1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_5,signature,"""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""",1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_6,int,30,30,30,1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_7,list,"[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]",1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_8,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_9,str,"""1,234.50""","""1,234.50""","""1,234.50""",1,1,0,0,0
+c3_bugfix,native_patch,2,3,c3_p3_10,number,104.86,104.86,104.86,1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_1,ident,"""normalize_amount""","""normalize_amount""","""normalize_amount""",1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_2,bool,false,false,false,1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_3,int,40,40,40,1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_4,number,0.3,0.3,0.3,1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_5,number,104.3,104.3,104.3,1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_6,value_or_raises,49.73,49.73,49.73,1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_7,number,0.0,0.0,0.0,1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_8,list,"[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]",1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_9,path,"""invoices/report.py""","""invoices/report.py""","""invoices/report.py""",1,1,0,0,0
+c3_bugfix,native_patch,2,5,c3_p5_10,number,2.0,2.0,2.0,1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_1,number,1250.5,1250.5,1250.5,1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_2,number,8.0,8.0,8.0,1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_3,int,5,5,5,1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_4,number,13.5,13.5,13.5,1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_5,signature,"""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""","""add_tax(total, rate=0.07)""",1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_6,int,30,30,30,1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_7,list,"[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]","[""SKU1"", 2, 1250.5]",1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_8,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_9,str,"""1,234.50""","""1,234.50""","""1,234.50""",1,1,0,0,0
+c3_bugfix,native_patch,3,3,c3_p3_10,number,104.86,104.86,104.86,1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_1,ident,"""normalize_amount""","""normalize_amount""","""normalize_amount""",1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_2,bool,false,false,false,1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_3,int,40,40,40,1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_4,number,0.3,0.3,0.3,1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_5,number,104.3,104.3,104.3,1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_6,value_or_raises,49.73,49.73,49.73,1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_7,number,0.0,0.0,0.0,1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_8,list,"[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]","[[""A"", 1, 2.5], [""B"", 2, 1000.0]]",1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_9,path,"""invoices/report.py""","""invoices/report.py""","""invoices/report.py""",1,1,0,0,0
+c3_bugfix,native_patch,3,5,c3_p5_10,number,2.0,2.0,2.0,1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_1,signature,"""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""",1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_2,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_3,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_4,list,"[""Zed"", ""Mid""]","[""Zed"", ""Mid""]","[""Zed"", ""Mid""]",1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_5,path,"""library/models.py""","""library/models.py""","""library/models.py""",1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_6,list,"[""isbn"", ""title"", ""author"", ""year"", ""copies""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]",1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_8,str,"""Zed (1999) by Ann""","""Zed (1999) by Ann""","""Zed (1999) by Ann""",1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_9,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,compact,1,3,c4_p3_10,int,"""raises AttributeError""","""raises AttributeError""",14,0,0,0,0,0
+c4_datamodel,compact,1,5,c4_p5_1,signature,"""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""",1,1,0,0,0
+c4_datamodel,compact,1,5,c4_p5_2,int,21,21,21,1,1,0,0,0
+c4_datamodel,compact,1,5,c4_p5_3,ident,"""lend""","""lend""","""lend""",1,1,0,0,0
+c4_datamodel,compact,1,5,c4_p5_4,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact,1,5,c4_p5_5,ident,"""published""","""published""","""published""",1,1,0,0,0
+c4_datamodel,compact,1,5,c4_p5_6,list,"[""isbn"", ""title"", ""author"", ""published"", ""copies""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]",1,1,0,0,0
+c4_datamodel,compact,1,5,c4_p5_7,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,compact,1,5,c4_p5_8,list,"[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]",1,1,0,0,0
+c4_datamodel,compact,1,5,c4_p5_9,value_or_raises,"""raises KeyError""","""raises KeyError""","""raises KeyError""",1,1,0,0,0
+c4_datamodel,compact,1,5,c4_p5_10,bool,false,"""raises AttributeError""",false,0,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_1,signature,"""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""",1,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_2,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_3,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_4,list,"[""Zed"", ""Mid""]","[""Zed"", ""Mid""]","[""Zed"", ""Mid""]",1,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_5,path,"""library/models.py""","""library/models.py""","""library/models.py""",1,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_6,list,"[""isbn"", ""title"", ""author"", ""year"", ""copies""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]",1,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_8,str,"""Zed (1999) by Ann""","""Zed (1999) by Ann""","""Zed (1999) by Ann""",1,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_9,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,compact,2,3,c4_p3_10,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_1,signature,"""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""",1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_2,int,21,21,21,1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_3,ident,"""lend""","""lend""","""lend""",1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_4,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_5,ident,"""published""","""published""","""published""",1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_6,list,"[""isbn"", ""title"", ""author"", ""published"", ""copies""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]",1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_7,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_8,list,"[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]",1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_9,value_or_raises,"""raises KeyError""","""raises KeyError""","""raises KeyError""",1,1,0,0,0
+c4_datamodel,compact,2,5,c4_p5_10,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact,3,3,c4_p3_1,signature,"""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""",1,1,0,0,0
+c4_datamodel,compact,3,3,c4_p3_2,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact,3,3,c4_p3_3,str,"""Alpha""",TRUTH_ERROR,"""Alpha""",,1,1,0,0
+c4_datamodel,compact,3,3,c4_p3_4,list,"[""Zed"", ""Mid""]",TRUTH_ERROR,"[""Zed"", ""Mid""]",,1,1,0,0
+c4_datamodel,compact,3,3,c4_p3_5,path,"""library/models.py""","""library/models.py""","""library/models.py""",1,1,0,0,0
+c4_datamodel,compact,3,3,c4_p3_6,list,"[""isbn"", ""title"", ""author"", ""year"", ""copies""]",TRUTH_ERROR,"[""author"", ""copies"", ""isbn"", ""title"", ""year""]",,1,1,0,0
+c4_datamodel,compact,3,3,c4_p3_7,value_or_raises,"""raises ValueError""",TRUTH_ERROR,"""raises ValueError""",,1,1,0,0
+c4_datamodel,compact,3,3,c4_p3_8,str,"""Zed (1999) by Ann""","""Zed (1999) by Ann""","""Zed (1999) by Ann""",1,1,0,0,0
+c4_datamodel,compact,3,3,c4_p3_9,value_or_raises,"""raises ValueError""",TRUTH_ERROR,"""raises ValueError""",,1,1,0,0
+c4_datamodel,compact,3,3,c4_p3_10,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact,3,5,c4_p5_1,signature,"""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""",1,1,0,0,0
+c4_datamodel,compact,3,5,c4_p5_2,int,21,21,21,1,1,0,0,0
+c4_datamodel,compact,3,5,c4_p5_3,ident,"""lend""",TRUTH_ERROR,"""lend""",,1,1,0,0
+c4_datamodel,compact,3,5,c4_p5_4,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact,3,5,c4_p5_5,ident,"""published""","""published""","""published""",1,1,0,0,0
+c4_datamodel,compact,3,5,c4_p5_6,list,"[""isbn"", ""title"", ""author"", ""published"", ""copies""]",TRUTH_ERROR,"[""author"", ""copies"", ""isbn"", ""published"", ""title""]",,1,1,0,0
+c4_datamodel,compact,3,5,c4_p5_7,str,"""Alpha""",TRUTH_ERROR,"""Alpha""",,1,1,0,0
+c4_datamodel,compact,3,5,c4_p5_8,list,"[""Alpha"", ""Beta""]",TRUTH_ERROR,"[""Alpha"", ""Beta""]",,1,1,0,0
+c4_datamodel,compact,3,5,c4_p5_9,value_or_raises,"""raises KeyError""",TRUTH_ERROR,"""raises KeyError""",,1,1,0,0
+c4_datamodel,compact,3,5,c4_p5_10,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_1,signature,"""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_2,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_3,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_4,list,"[""Zed"", ""Mid""]","[""Zed"", ""Mid""]","[""Zed"", ""Mid""]",1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_5,path,"""library/models.py""","""library/models.py""","""library/models.py""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_6,list,"[""isbn"", ""title"", ""author"", ""year"", ""copies""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]",1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_8,str,"""Zed (1999) by Ann""","""Zed (1999) by Ann""","""Zed (1999) by Ann""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_9,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,3,c4_p3_10,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_1,signature,"""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_2,int,21,21,21,1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_3,ident,"""lend""","""lend""","""lend""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_4,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_5,ident,"""published""","""published""","""published""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_6,list,"[""isbn"", ""title"", ""author"", ""published"", ""copies""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]",1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_7,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_8,list,"[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]",1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_9,value_or_raises,"""raises KeyError""","""raises KeyError""","""raises KeyError""",1,1,0,0,0
+c4_datamodel,compact_expanded,1,5,c4_p5_10,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_1,signature,"""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""",1,1,0,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_2,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_3,str,"""Alpha""",TRUTH_ERROR,"""Alpha""",,1,1,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_4,list,"[""Zed"", ""Mid""]",TRUTH_ERROR,"[""Zed"", ""Mid""]",,1,1,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_5,path,"""library/models.py""","""library/models.py""","""library/models.py""",1,1,0,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_6,list,"[""isbn"", ""title"", ""author"", ""year"", ""copies""]",TRUTH_ERROR,"[""author"", ""copies"", ""isbn"", ""title"", ""year""]",,1,1,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_7,value_or_raises,"""raises ValueError""",TRUTH_ERROR,"""raises ValueError""",,1,1,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_8,str,"""Zed (1999) by Ann""","""Zed (1999) by Ann""","""Zed (1999) by Ann""",1,1,0,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_9,value_or_raises,"""raises ValueError""",TRUTH_ERROR,"""raises ValueError""",,1,1,0,0
+c4_datamodel,compact_expanded,2,3,c4_p3_10,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_1,signature,"""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""",1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_2,int,21,21,21,1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_3,ident,"""lend""","""lend""","""lend""",1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_4,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_5,ident,"""published""","""published""","""published""",1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_6,list,"[""isbn"", ""title"", ""author"", ""published"", ""copies""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]",1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_7,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_8,list,"[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]",1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_9,value_or_raises,"""raises KeyError""","""raises KeyError""","""raises KeyError""",1,1,0,0,0
+c4_datamodel,compact_expanded,2,5,c4_p5_10,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_1,signature,"""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_2,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_3,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_4,list,"[""Zed"", ""Mid""]","[""Zed"", ""Mid""]","[""Zed"", ""Mid""]",1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_5,path,"""library/models.py""","""library/models.py""","""library/models.py""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_6,list,"[""isbn"", ""title"", ""author"", ""year"", ""copies""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]",1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_8,str,"""Zed (1999) by Ann""","""Zed (1999) by Ann""","""Zed (1999) by Ann""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_9,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,3,c4_p3_10,int,14,14,14,1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_1,signature,"""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_2,int,21,21,21,1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_3,ident,"""lend""","""lend""","""lend""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_4,bool,false,false,false,1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_5,ident,"""published""","""published""","""published""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_6,list,"[""isbn"", ""title"", ""author"", ""published"", ""copies""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]",1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_7,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_8,list,"[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]",1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_9,value_or_raises,"""raises KeyError""","""raises KeyError""","""raises KeyError""",1,1,0,0,0
+c4_datamodel,compact_expanded,3,5,c4_p5_10,bool,false,false,false,1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_1,signature,"""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""",1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_2,int,14,14,14,1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_3,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_4,list,"[""Zed"", ""Mid""]","[""Zed"", ""Mid""]","[""Zed"", ""Mid""]",1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_5,path,"""library/models.py""","""library/models.py""","""library/models.py""",1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_6,list,"[""isbn"", ""title"", ""author"", ""year"", ""copies""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]",1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_8,str,"""Zed (1999) by Ann""","""Zed (1999) by Ann""","""Zed (1999) by Ann""",1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_9,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,native_patch,1,3,c4_p3_10,int,14,14,14,1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_1,signature,"""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""",1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_2,int,21,21,21,1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_3,ident,"""lend""","""lend""","""lend""",1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_4,bool,false,false,false,1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_5,ident,"""published""","""published""","""published""",1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_6,list,"[""isbn"", ""title"", ""author"", ""published"", ""copies""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]",1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_7,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_8,list,"[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]",1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_9,value_or_raises,"""raises KeyError""","""raises KeyError""","""raises KeyError""",1,1,0,0,0
+c4_datamodel,native_patch,1,5,c4_p5_10,bool,false,false,false,1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_1,signature,"""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""",1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_2,int,14,14,14,1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_3,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_4,list,"[""Zed"", ""Mid""]","[""Zed"", ""Mid""]","[""Zed"", ""Mid""]",1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_5,path,"""library/models.py""","""library/models.py""","""library/models.py""",1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_6,list,"[""isbn"", ""title"", ""author"", ""year"", ""copies""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]",1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_8,str,"""Zed (1999) by Ann""","""Zed (1999) by Ann""","""Zed (1999) by Ann""",1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_9,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,native_patch,2,3,c4_p3_10,int,14,14,14,1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_1,signature,"""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""",1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_2,int,21,21,21,1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_3,ident,"""lend""","""lend""","""lend""",1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_4,bool,false,false,false,1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_5,ident,"""published""","""published""","""published""",1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_6,list,"[""isbn"", ""title"", ""author"", ""published"", ""copies""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]",1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_7,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_8,list,"[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]",1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_9,value_or_raises,"""raises KeyError""","""raises KeyError""","""raises KeyError""",1,1,0,0,0
+c4_datamodel,native_patch,2,5,c4_p5_10,bool,false,false,false,1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_1,signature,"""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""","""Book(isbn, title, author, year, copies=1)""",1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_2,int,14,14,14,1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_3,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_4,list,"[""Zed"", ""Mid""]","[""Zed"", ""Mid""]","[""Zed"", ""Mid""]",1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_5,path,"""library/models.py""","""library/models.py""","""library/models.py""",1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_6,list,"[""isbn"", ""title"", ""author"", ""year"", ""copies""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]","[""author"", ""copies"", ""isbn"", ""title"", ""year""]",1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_8,str,"""Zed (1999) by Ann""","""Zed (1999) by Ann""","""Zed (1999) by Ann""",1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_9,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c4_datamodel,native_patch,3,3,c4_p3_10,int,14,14,14,1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_1,signature,"""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""","""Book(isbn, title, author, published, copies=1)""",1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_2,int,21,21,21,1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_3,ident,"""lend""","""lend""","""lend""",1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_4,bool,false,false,false,1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_5,ident,"""published""","""published""","""published""",1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_6,list,"[""isbn"", ""title"", ""author"", ""published"", ""copies""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]","[""author"", ""copies"", ""isbn"", ""published"", ""title""]",1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_7,str,"""Alpha""","""Alpha""","""Alpha""",1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_8,list,"[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]","[""Alpha"", ""Beta""]",1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_9,value_or_raises,"""raises KeyError""","""raises KeyError""","""raises KeyError""",1,1,0,0,0
+c4_datamodel,native_patch,3,5,c4_p5_10,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,compact,1,3,c5_p3_1,int,20,20,20,1,1,0,0,0
+c5_cliconfig,compact,1,3,c5_p3_2,signature,"""load_config(path=None, env=None)""","""load_config(path=None, env=None)""","""load_config(path=None, env=None)""",1,1,0,0,0
+c5_cliconfig,compact,1,3,c5_p3_3,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact,1,3,c5_p3_4,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c5_cliconfig,compact,1,3,c5_p3_5,int,35,35,35,1,1,0,0,0
+c5_cliconfig,compact,1,3,c5_p3_6,int,1,1,1,1,1,0,0,0
+c5_cliconfig,compact,1,3,c5_p3_7,bool,true,true,true,1,1,0,0,0
+c5_cliconfig,compact,1,3,c5_p3_8,signature,"""sort_items(items, key)""","""sort_items(items, key)""","""sort_items(items, key)""",1,1,0,0,0
+c5_cliconfig,compact,1,3,c5_p3_9,ident,"""low_items""","""low_items""","""low_items""",1,1,0,0,0
+c5_cliconfig,compact,1,5,c5_p5_1,str,"""items.json""","""items.json""","""items.json""",1,1,0,0,0
+c5_cliconfig,compact,1,5,c5_p5_2,signature,"""low_items(items, threshold)""","""low_items(items, threshold)""","""low_items(items, threshold)""",1,1,0,0,0
+c5_cliconfig,compact,1,5,c5_p5_3,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,compact,1,5,c5_p5_4,ident,"""order_items""","""order_items""","""order_items""",1,1,0,0,0
+c5_cliconfig,compact,1,5,c5_p5_5,value_or_raises,"""sku""","""sku""","""sku""",1,1,0,0,0
+c5_cliconfig,compact,1,5,c5_p5_6,int,37,37,37,1,1,0,0,0
+c5_cliconfig,compact,1,5,c5_p5_7,ident,"""Z-1""","""Z-1""","""Z-1""",1,1,0,0,0
+c5_cliconfig,compact,1,5,c5_p5_8,int,5,5,5,1,1,0,0,0
+c5_cliconfig,compact,1,5,c5_p5_9,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact,2,3,c5_p3_1,int,20,20,20,1,1,0,0,0
+c5_cliconfig,compact,2,3,c5_p3_2,signature,"""load_config(path=None, env=None)""","""load_config(path=None, env=None)""","""load_config(path=None, env=None)""",1,1,0,0,0
+c5_cliconfig,compact,2,3,c5_p3_3,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact,2,3,c5_p3_4,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c5_cliconfig,compact,2,3,c5_p3_5,int,35,35,35,1,1,0,0,0
+c5_cliconfig,compact,2,3,c5_p3_6,int,1,1,1,1,1,0,0,0
+c5_cliconfig,compact,2,3,c5_p3_7,bool,true,true,true,1,1,0,0,0
+c5_cliconfig,compact,2,3,c5_p3_8,signature,"""sort_items(items, key)""","""sort_items(items, key)""","""sort_items(items, key)""",1,1,0,0,0
+c5_cliconfig,compact,2,3,c5_p3_9,ident,"""low_items""","""low_items""","""low_items""",1,1,0,0,0
+c5_cliconfig,compact,2,5,c5_p5_1,str,"""items.json""","""items.json""","""items.json""",1,1,0,0,0
+c5_cliconfig,compact,2,5,c5_p5_2,signature,"""low_items(items, threshold)""","""low_items(items, threshold)""","""low_items(items, threshold)""",1,1,0,0,0
+c5_cliconfig,compact,2,5,c5_p5_3,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,compact,2,5,c5_p5_4,ident,"""order_items""","""order_items""","""order_items""",1,1,0,0,0
+c5_cliconfig,compact,2,5,c5_p5_5,value_or_raises,"""sku""","""sku""","""sku""",1,1,0,0,0
+c5_cliconfig,compact,2,5,c5_p5_6,int,37,37,37,1,1,0,0,0
+c5_cliconfig,compact,2,5,c5_p5_7,ident,"""Z-1""","""Z-1""","""Z-1""",1,1,0,0,0
+c5_cliconfig,compact,2,5,c5_p5_8,int,5,5,5,1,1,0,0,0
+c5_cliconfig,compact,2,5,c5_p5_9,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact,3,3,c5_p3_1,int,20,20,20,1,1,0,0,0
+c5_cliconfig,compact,3,3,c5_p3_2,signature,"""load_config(path=None, env=None)""","""load_config(path=None, env=None)""","""load_config(path=None, env=None)""",1,1,0,0,0
+c5_cliconfig,compact,3,3,c5_p3_3,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact,3,3,c5_p3_4,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c5_cliconfig,compact,3,3,c5_p3_5,int,35,35,35,1,1,0,0,0
+c5_cliconfig,compact,3,3,c5_p3_6,int,1,1,1,1,1,0,0,0
+c5_cliconfig,compact,3,3,c5_p3_7,bool,true,true,true,1,1,0,0,0
+c5_cliconfig,compact,3,3,c5_p3_8,signature,"""sort_items(items, key)""","""sort_items(items, key)""","""sort_items(items, key)""",1,1,0,0,0
+c5_cliconfig,compact,3,3,c5_p3_9,ident,"""low_items""","""low_items""","""low_items""",1,1,0,0,0
+c5_cliconfig,compact,3,5,c5_p5_1,str,"""items.json""","""items.json""","""items.json""",1,1,0,0,0
+c5_cliconfig,compact,3,5,c5_p5_2,signature,"""low_items(items, threshold)""","""low_items(items, threshold)""","""low_items(items, threshold)""",1,1,0,0,0
+c5_cliconfig,compact,3,5,c5_p5_3,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,compact,3,5,c5_p5_4,ident,"""order_items""","""order_items""","""order_items""",1,1,0,0,0
+c5_cliconfig,compact,3,5,c5_p5_5,value_or_raises,"""sku""","""sku""","""sku""",1,1,0,0,0
+c5_cliconfig,compact,3,5,c5_p5_6,int,37,37,37,1,1,0,0,0
+c5_cliconfig,compact,3,5,c5_p5_7,ident,"""Z-1""","""Z-1""","""Z-1""",1,1,0,0,0
+c5_cliconfig,compact,3,5,c5_p5_8,int,5,5,5,1,1,0,0,0
+c5_cliconfig,compact,3,5,c5_p5_9,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,3,c5_p3_1,int,20,20,20,1,1,0,0,0
+c5_cliconfig,compact_expanded,1,3,c5_p3_2,signature,"""load_config(path=None, env=None)""","""load_config(path=None, env=None)""","""load_config(path=None, env=None)""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,3,c5_p3_3,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,3,c5_p3_4,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,3,c5_p3_5,int,35,35,35,1,1,0,0,0
+c5_cliconfig,compact_expanded,1,3,c5_p3_6,int,1,1,1,1,1,0,0,0
+c5_cliconfig,compact_expanded,1,3,c5_p3_7,bool,true,true,true,1,1,0,0,0
+c5_cliconfig,compact_expanded,1,3,c5_p3_8,signature,"""sort_items(items, key)""","""sort_items(items, key)""","""sort_items(items, key)""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,3,c5_p3_9,ident,"""low_items""","""low_items""","""low_items""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,5,c5_p5_1,str,"""items.json""","""items.json""","""items.json""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,5,c5_p5_2,signature,"""low_items(items, threshold)""","""low_items(items, threshold)""","""low_items(items, threshold)""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,5,c5_p5_3,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,compact_expanded,1,5,c5_p5_4,ident,"""order_items""","""order_items""","""order_items""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,5,c5_p5_5,value_or_raises,"""sku""","""sku""","""sku""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,5,c5_p5_6,int,37,37,37,1,1,0,0,0
+c5_cliconfig,compact_expanded,1,5,c5_p5_7,ident,"""Z-1""","""Z-1""","""Z-1""",1,1,0,0,0
+c5_cliconfig,compact_expanded,1,5,c5_p5_8,int,5,5,5,1,1,0,0,0
+c5_cliconfig,compact_expanded,1,5,c5_p5_9,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,3,c5_p3_1,int,20,20,20,1,1,0,0,0
+c5_cliconfig,compact_expanded,2,3,c5_p3_2,signature,"""load_config(path=None, env=None)""","""load_config(path=None, env=None)""","""load_config(path=None, env=None)""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,3,c5_p3_3,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,3,c5_p3_4,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,3,c5_p3_5,int,35,35,35,1,1,0,0,0
+c5_cliconfig,compact_expanded,2,3,c5_p3_6,int,1,1,1,1,1,0,0,0
+c5_cliconfig,compact_expanded,2,3,c5_p3_7,bool,true,true,true,1,1,0,0,0
+c5_cliconfig,compact_expanded,2,3,c5_p3_8,signature,"""sort_items(items, key)""","""sort_items(items, key)""","""sort_items(items, key)""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,3,c5_p3_9,ident,"""low_items""","""low_items""","""low_items""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,5,c5_p5_1,str,"""items.json""","""items.json""","""items.json""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,5,c5_p5_2,signature,"""low_items(items, threshold)""","""low_items(items, threshold)""","""low_items(items, threshold)""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,5,c5_p5_3,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,compact_expanded,2,5,c5_p5_4,ident,"""order_items""","""order_items""","""order_items""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,5,c5_p5_5,value_or_raises,"""sku""","""sku""","""sku""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,5,c5_p5_6,int,37,37,37,1,1,0,0,0
+c5_cliconfig,compact_expanded,2,5,c5_p5_7,ident,"""Z-1""","""Z-1""","""Z-1""",1,1,0,0,0
+c5_cliconfig,compact_expanded,2,5,c5_p5_8,int,5,5,5,1,1,0,0,0
+c5_cliconfig,compact_expanded,2,5,c5_p5_9,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,3,c5_p3_1,int,20,20,20,1,1,0,0,0
+c5_cliconfig,compact_expanded,3,3,c5_p3_2,signature,"""load_config(path=None, env=None)""","""load_config(path=None, env=None)""","""load_config(path=None, env=None)""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,3,c5_p3_3,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,3,c5_p3_4,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,3,c5_p3_5,int,35,35,35,1,1,0,0,0
+c5_cliconfig,compact_expanded,3,3,c5_p3_6,int,1,1,1,1,1,0,0,0
+c5_cliconfig,compact_expanded,3,3,c5_p3_7,bool,true,true,true,1,1,0,0,0
+c5_cliconfig,compact_expanded,3,3,c5_p3_8,signature,"""sort_items(items, key)""","""sort_items(items, key)""","""sort_items(items, key)""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,3,c5_p3_9,ident,"""low_items""","""low_items""","""low_items""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,5,c5_p5_1,str,"""items.json""","""items.json""","""items.json""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,5,c5_p5_2,signature,"""low_items(items, threshold)""","""low_items(items, threshold)""","""low_items(items, threshold)""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,5,c5_p5_3,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,compact_expanded,3,5,c5_p5_4,ident,"""order_items""","""order_items""","""order_items""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,5,c5_p5_5,value_or_raises,"""sku""","""sku""","""sku""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,5,c5_p5_6,int,37,37,37,1,1,0,0,0
+c5_cliconfig,compact_expanded,3,5,c5_p5_7,ident,"""Z-1""","""Z-1""","""Z-1""",1,1,0,0,0
+c5_cliconfig,compact_expanded,3,5,c5_p5_8,int,5,5,5,1,1,0,0,0
+c5_cliconfig,compact_expanded,3,5,c5_p5_9,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,native_patch,1,3,c5_p3_1,int,20,20,20,1,1,0,0,0
+c5_cliconfig,native_patch,1,3,c5_p3_2,signature,"""load_config(path=None, env=None)""","""load_config(path=None, env=None)""","""load_config(path=None, env=None)""",1,1,0,0,0
+c5_cliconfig,native_patch,1,3,c5_p3_3,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,native_patch,1,3,c5_p3_4,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c5_cliconfig,native_patch,1,3,c5_p3_5,int,35,35,35,1,1,0,0,0
+c5_cliconfig,native_patch,1,3,c5_p3_6,int,1,1,1,1,1,0,0,0
+c5_cliconfig,native_patch,1,3,c5_p3_7,bool,true,true,true,1,1,0,0,0
+c5_cliconfig,native_patch,1,3,c5_p3_8,signature,"""sort_items(items, key)""","""sort_items(items, key)""","""sort_items(items, key)""",1,1,0,0,0
+c5_cliconfig,native_patch,1,3,c5_p3_9,ident,"""low_items""","""low_items""","""low_items""",1,1,0,0,0
+c5_cliconfig,native_patch,1,5,c5_p5_1,str,"""items.json""","""items.json""","""items.json""",1,1,0,0,0
+c5_cliconfig,native_patch,1,5,c5_p5_2,signature,"""low_items(items, threshold)""","""low_items(items, threshold)""","""low_items(items, threshold)""",1,1,0,0,0
+c5_cliconfig,native_patch,1,5,c5_p5_3,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,native_patch,1,5,c5_p5_4,ident,"""order_items""","""order_items""","""order_items""",1,1,0,0,0
+c5_cliconfig,native_patch,1,5,c5_p5_5,value_or_raises,"""sku""","""sku""","""sku""",1,1,0,0,0
+c5_cliconfig,native_patch,1,5,c5_p5_6,int,37,37,37,1,1,0,0,0
+c5_cliconfig,native_patch,1,5,c5_p5_7,ident,"""Z-1""","""Z-1""","""Z-1""",1,1,0,0,0
+c5_cliconfig,native_patch,1,5,c5_p5_8,int,5,5,5,1,1,0,0,0
+c5_cliconfig,native_patch,1,5,c5_p5_9,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,native_patch,2,3,c5_p3_1,int,20,20,20,1,1,0,0,0
+c5_cliconfig,native_patch,2,3,c5_p3_2,signature,"""load_config(path=None, env=None)""","""load_config(path=None, env=None)""","""load_config(path=None, env=None)""",1,1,0,0,0
+c5_cliconfig,native_patch,2,3,c5_p3_3,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,native_patch,2,3,c5_p3_4,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c5_cliconfig,native_patch,2,3,c5_p3_5,int,35,35,35,1,1,0,0,0
+c5_cliconfig,native_patch,2,3,c5_p3_6,int,1,1,1,1,1,0,0,0
+c5_cliconfig,native_patch,2,3,c5_p3_7,bool,true,true,true,1,1,0,0,0
+c5_cliconfig,native_patch,2,3,c5_p3_8,signature,"""sort_items(items, key)""","""sort_items(items, key)""","""sort_items(items, key)""",1,1,0,0,0
+c5_cliconfig,native_patch,2,3,c5_p3_9,ident,"""low_items""","""low_items""","""low_items""",1,1,0,0,0
+c5_cliconfig,native_patch,2,5,c5_p5_1,str,"""items.json""","""items.json""","""items.json""",1,1,0,0,0
+c5_cliconfig,native_patch,2,5,c5_p5_2,signature,"""low_items(items, threshold)""","""low_items(items, threshold)""","""low_items(items, threshold)""",1,1,0,0,0
+c5_cliconfig,native_patch,2,5,c5_p5_3,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,native_patch,2,5,c5_p5_4,ident,"""order_items""","""order_items""","""order_items""",1,1,0,0,0
+c5_cliconfig,native_patch,2,5,c5_p5_5,value_or_raises,"""sku""","""sku""","""sku""",1,1,0,0,0
+c5_cliconfig,native_patch,2,5,c5_p5_6,int,37,37,37,1,1,0,0,0
+c5_cliconfig,native_patch,2,5,c5_p5_7,ident,"""Z-1""","""Z-1""","""Z-1""",1,1,0,0,0
+c5_cliconfig,native_patch,2,5,c5_p5_8,int,5,5,5,1,1,0,0,0
+c5_cliconfig,native_patch,2,5,c5_p5_9,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,native_patch,3,3,c5_p3_1,int,20,20,20,1,1,0,0,0
+c5_cliconfig,native_patch,3,3,c5_p3_2,signature,"""load_config(path=None, env=None)""","""load_config(path=None, env=None)""","""load_config(path=None, env=None)""",1,1,0,0,0
+c5_cliconfig,native_patch,3,3,c5_p3_3,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c5_cliconfig,native_patch,3,3,c5_p3_4,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c5_cliconfig,native_patch,3,3,c5_p3_5,int,35,35,35,1,1,0,0,0
+c5_cliconfig,native_patch,3,3,c5_p3_6,int,1,1,1,1,1,0,0,0
+c5_cliconfig,native_patch,3,3,c5_p3_7,bool,true,true,true,1,1,0,0,0
+c5_cliconfig,native_patch,3,3,c5_p3_8,signature,"""sort_items(items, key)""","""sort_items(items, key)""","""sort_items(items, key)""",1,1,0,0,0
+c5_cliconfig,native_patch,3,3,c5_p3_9,ident,"""low_items""","""low_items""","""low_items""",1,1,0,0,0
+c5_cliconfig,native_patch,3,5,c5_p5_1,str,"""items.json""","""items.json""","""items.json""",1,1,0,0,0
+c5_cliconfig,native_patch,3,5,c5_p5_2,signature,"""low_items(items, threshold)""","""low_items(items, threshold)""","""low_items(items, threshold)""",1,1,0,0,0
+c5_cliconfig,native_patch,3,5,c5_p5_3,bool,false,false,false,1,1,0,0,0
+c5_cliconfig,native_patch,3,5,c5_p5_4,ident,"""order_items""","""order_items""","""order_items""",1,1,0,0,0
+c5_cliconfig,native_patch,3,5,c5_p5_5,value_or_raises,"""sku""","""sku""","""sku""",1,1,0,0,0
+c5_cliconfig,native_patch,3,5,c5_p5_6,int,37,37,37,1,1,0,0,0
+c5_cliconfig,native_patch,3,5,c5_p5_7,ident,"""Z-1""","""Z-1""","""Z-1""",1,1,0,0,0
+c5_cliconfig,native_patch,3,5,c5_p5_8,int,5,5,5,1,1,0,0,0
+c5_cliconfig,native_patch,3,5,c5_p5_9,path,"""stockcli/config.py""","""stockcli/config.py""","""stockcli/config.py""",1,1,0,0,0
+c6_algorithm,compact,1,3,c6_p3_1,int,4,4,4,1,1,0,0,0
+c6_algorithm,compact,1,3,c6_p3_2,signature,"""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact,1,3,c6_p3_3,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact,1,3,c6_p3_4,number,2,2,2,1,1,0,0,0
+c6_algorithm,compact,1,3,c6_p3_5,path,"""gridpath/grid.py""","""gridpath/grid.py""","""gridpath/grid.py""",1,1,0,0,0
+c6_algorithm,compact,1,3,c6_p3_6,signature,"""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact,1,3,c6_p3_7,bool,true,true,true,1,1,0,0,0
+c6_algorithm,compact,1,3,c6_p3_8,list,"[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]",1,1,0,0,0
+c6_algorithm,compact,1,3,c6_p3_9,int,5,5,5,1,1,0,0,0
+c6_algorithm,compact,1,5,c6_p5_1,ident,"""cost_map""","""cost_map""","""cost_map""",1,1,0,0,0
+c6_algorithm,compact,1,5,c6_p5_2,ident,"""cells_within""","""cells_within""","""cells_within""",1,1,0,0,0
+c6_algorithm,compact,1,5,c6_p5_3,bool,false,false,false,1,1,0,0,0
+c6_algorithm,compact,1,5,c6_p5_4,signature,"""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact,1,5,c6_p5_5,number,3,3,3,1,1,0,0,0
+c6_algorithm,compact,1,5,c6_p5_6,list,"[[2, 3], 5]","[[2, 3], 5]","[[2, 3], 5]",1,1,0,0,0
+c6_algorithm,compact,1,5,c6_p5_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact,1,5,c6_p5_8,str,"""tiny""","""tiny""","""tiny""",1,1,0,0,0
+c6_algorithm,compact,1,5,c6_p5_9,int,2,2,2,1,1,0,0,0
+c6_algorithm,compact,2,3,c6_p3_1,int,4,4,4,1,1,0,0,0
+c6_algorithm,compact,2,3,c6_p3_2,signature,"""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact,2,3,c6_p3_3,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact,2,3,c6_p3_4,number,2,2,2,1,1,0,0,0
+c6_algorithm,compact,2,3,c6_p3_5,path,"""gridpath/grid.py""","""gridpath/grid.py""","""gridpath/grid.py""",1,1,0,0,0
+c6_algorithm,compact,2,3,c6_p3_6,signature,"""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact,2,3,c6_p3_7,bool,true,true,true,1,1,0,0,0
+c6_algorithm,compact,2,3,c6_p3_8,list,"[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]",1,1,0,0,0
+c6_algorithm,compact,2,3,c6_p3_9,int,5,5,5,1,1,0,0,0
+c6_algorithm,compact,2,5,c6_p5_1,ident,"""cost_map""","""cost_map""","""cost_map""",1,1,0,0,0
+c6_algorithm,compact,2,5,c6_p5_2,ident,"""cells_within""","""cells_within""","""cells_within""",1,1,0,0,0
+c6_algorithm,compact,2,5,c6_p5_3,bool,false,false,false,1,1,0,0,0
+c6_algorithm,compact,2,5,c6_p5_4,signature,"""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact,2,5,c6_p5_5,number,3,3,3,1,1,0,0,0
+c6_algorithm,compact,2,5,c6_p5_6,list,"[[2, 3], 5]","[[2, 3], 5]","[[2, 3], 5]",1,1,0,0,0
+c6_algorithm,compact,2,5,c6_p5_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact,2,5,c6_p5_8,str,"""tiny""","""tiny""","""tiny""",1,1,0,0,0
+c6_algorithm,compact,2,5,c6_p5_9,int,2,2,2,1,1,0,0,0
+c6_algorithm,compact,3,3,c6_p3_1,int,4,4,4,1,1,0,0,0
+c6_algorithm,compact,3,3,c6_p3_2,signature,"""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact,3,3,c6_p3_3,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact,3,3,c6_p3_4,number,2,2,2,1,1,0,0,0
+c6_algorithm,compact,3,3,c6_p3_5,path,"""gridpath/grid.py""","""gridpath/grid.py""","""gridpath/grid.py""",1,1,0,0,0
+c6_algorithm,compact,3,3,c6_p3_6,signature,"""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact,3,3,c6_p3_7,bool,true,true,true,1,1,0,0,0
+c6_algorithm,compact,3,3,c6_p3_8,list,"[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]",1,1,0,0,0
+c6_algorithm,compact,3,3,c6_p3_9,int,5,5,5,1,1,0,0,0
+c6_algorithm,compact,3,5,c6_p5_1,ident,"""cost_map""","""cost_map""","""cost_map""",1,1,0,0,0
+c6_algorithm,compact,3,5,c6_p5_2,ident,"""cells_within""","""cells_within""","""cells_within""",1,1,0,0,0
+c6_algorithm,compact,3,5,c6_p5_3,bool,false,false,false,1,1,0,0,0
+c6_algorithm,compact,3,5,c6_p5_4,signature,"""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact,3,5,c6_p5_5,number,3,3,3,1,1,0,0,0
+c6_algorithm,compact,3,5,c6_p5_6,list,"[[2, 3], 5]","[[2, 3], 5]","[[2, 3], 5]",1,1,0,0,0
+c6_algorithm,compact,3,5,c6_p5_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact,3,5,c6_p5_8,str,"""tiny""","""tiny""","""tiny""",1,1,0,0,0
+c6_algorithm,compact,3,5,c6_p5_9,int,2,2,2,1,1,0,0,0
+c6_algorithm,compact_expanded,1,3,c6_p3_1,int,4,4,4,1,1,0,0,0
+c6_algorithm,compact_expanded,1,3,c6_p3_2,signature,"""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact_expanded,1,3,c6_p3_3,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact_expanded,1,3,c6_p3_4,number,2,2,2,1,1,0,0,0
+c6_algorithm,compact_expanded,1,3,c6_p3_5,path,"""gridpath/grid.py""","""gridpath/grid.py""","""gridpath/grid.py""",1,1,0,0,0
+c6_algorithm,compact_expanded,1,3,c6_p3_6,signature,"""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact_expanded,1,3,c6_p3_7,bool,true,true,true,1,1,0,0,0
+c6_algorithm,compact_expanded,1,3,c6_p3_8,list,"[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]",1,1,0,0,0
+c6_algorithm,compact_expanded,1,3,c6_p3_9,int,5,5,5,1,1,0,0,0
+c6_algorithm,compact_expanded,1,5,c6_p5_1,ident,"""cost_map""","""cost_map""","""cost_map""",1,1,0,0,0
+c6_algorithm,compact_expanded,1,5,c6_p5_2,ident,"""cells_within""","""cells_within""","""cells_within""",1,1,0,0,0
+c6_algorithm,compact_expanded,1,5,c6_p5_3,bool,false,false,false,1,1,0,0,0
+c6_algorithm,compact_expanded,1,5,c6_p5_4,signature,"""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact_expanded,1,5,c6_p5_5,number,3,3,3,1,1,0,0,0
+c6_algorithm,compact_expanded,1,5,c6_p5_6,list,"[[2, 3], 5]","[[2, 3], 5]","[[2, 3], 5]",1,1,0,0,0
+c6_algorithm,compact_expanded,1,5,c6_p5_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact_expanded,1,5,c6_p5_8,str,"""tiny""","""tiny""","""tiny""",1,1,0,0,0
+c6_algorithm,compact_expanded,1,5,c6_p5_9,int,2,2,2,1,1,0,0,0
+c6_algorithm,compact_expanded,2,3,c6_p3_1,int,4,4,4,1,1,0,0,1
+c6_algorithm,compact_expanded,2,3,c6_p3_2,signature,"""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""",1,1,0,0,1
+c6_algorithm,compact_expanded,2,3,c6_p3_3,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,1
+c6_algorithm,compact_expanded,2,3,c6_p3_4,number,2,2,2,1,1,0,0,1
+c6_algorithm,compact_expanded,2,3,c6_p3_5,path,"""gridpath/grid.py""","""gridpath/grid.py""","""gridpath/grid.py""",1,1,0,0,1
+c6_algorithm,compact_expanded,2,3,c6_p3_6,signature,"""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""",1,1,0,0,1
+c6_algorithm,compact_expanded,2,3,c6_p3_7,bool,true,true,true,1,1,0,0,1
+c6_algorithm,compact_expanded,2,3,c6_p3_8,list,"[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]",1,1,0,0,1
+c6_algorithm,compact_expanded,2,3,c6_p3_9,int,5,5,5,1,1,0,0,1
+c6_algorithm,compact_expanded,2,5,c6_p5_1,ident,"""cost_map""","""cost_map""","""cost_map""",1,1,0,0,1
+c6_algorithm,compact_expanded,2,5,c6_p5_2,ident,"""cells_within""","""cells_within""","""cells_within""",1,1,0,0,1
+c6_algorithm,compact_expanded,2,5,c6_p5_3,bool,false,false,false,1,1,0,0,1
+c6_algorithm,compact_expanded,2,5,c6_p5_4,signature,"""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""",1,1,0,0,1
+c6_algorithm,compact_expanded,2,5,c6_p5_5,number,3,3,3,1,1,0,0,1
+c6_algorithm,compact_expanded,2,5,c6_p5_6,list,"[[2, 3], 5]","[[2, 3], 5]","[[2, 3], 5]",1,1,0,0,1
+c6_algorithm,compact_expanded,2,5,c6_p5_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,1
+c6_algorithm,compact_expanded,2,5,c6_p5_8,str,"""tiny""","""tiny""","""tiny""",1,1,0,0,1
+c6_algorithm,compact_expanded,2,5,c6_p5_9,int,2,2,2,1,1,0,0,1
+c6_algorithm,compact_expanded,3,3,c6_p3_1,int,4,4,4,1,1,0,0,0
+c6_algorithm,compact_expanded,3,3,c6_p3_2,signature,"""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact_expanded,3,3,c6_p3_3,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact_expanded,3,3,c6_p3_4,number,2,2,2,1,1,0,0,0
+c6_algorithm,compact_expanded,3,3,c6_p3_5,path,"""gridpath/grid.py""","""gridpath/grid.py""","""gridpath/grid.py""",1,1,0,0,0
+c6_algorithm,compact_expanded,3,3,c6_p3_6,signature,"""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact_expanded,3,3,c6_p3_7,bool,true,true,true,1,1,0,0,0
+c6_algorithm,compact_expanded,3,3,c6_p3_8,list,"[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]",1,1,0,0,0
+c6_algorithm,compact_expanded,3,3,c6_p3_9,int,5,5,5,1,1,0,0,0
+c6_algorithm,compact_expanded,3,5,c6_p5_1,ident,"""cost_map""","""cost_map""","""cost_map""",1,1,0,0,0
+c6_algorithm,compact_expanded,3,5,c6_p5_2,ident,"""cells_within""","""cells_within""","""cells_within""",1,1,0,0,0
+c6_algorithm,compact_expanded,3,5,c6_p5_3,bool,false,false,false,1,1,0,0,0
+c6_algorithm,compact_expanded,3,5,c6_p5_4,signature,"""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""",1,1,0,0,0
+c6_algorithm,compact_expanded,3,5,c6_p5_5,number,3,3,3,1,1,0,0,0
+c6_algorithm,compact_expanded,3,5,c6_p5_6,list,"[[2, 3], 5]","[[2, 3], 5]","[[2, 3], 5]",1,1,0,0,0
+c6_algorithm,compact_expanded,3,5,c6_p5_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,compact_expanded,3,5,c6_p5_8,str,"""tiny""","""tiny""","""tiny""",1,1,0,0,0
+c6_algorithm,compact_expanded,3,5,c6_p5_9,int,2,2,2,1,1,0,0,0
+c6_algorithm,native_patch,1,3,c6_p3_1,int,4,4,4,1,1,0,0,0
+c6_algorithm,native_patch,1,3,c6_p3_2,signature,"""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""",1,1,0,0,0
+c6_algorithm,native_patch,1,3,c6_p3_3,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,native_patch,1,3,c6_p3_4,number,2,2,2,1,1,0,0,0
+c6_algorithm,native_patch,1,3,c6_p3_5,path,"""gridpath/grid.py""","""gridpath/grid.py""","""gridpath/grid.py""",1,1,0,0,0
+c6_algorithm,native_patch,1,3,c6_p3_6,signature,"""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""",1,1,0,0,0
+c6_algorithm,native_patch,1,3,c6_p3_7,bool,true,true,true,1,1,0,0,0
+c6_algorithm,native_patch,1,3,c6_p3_8,list,"[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]",1,1,0,0,0
+c6_algorithm,native_patch,1,3,c6_p3_9,int,5,5,5,1,1,0,0,0
+c6_algorithm,native_patch,1,5,c6_p5_1,ident,"""cost_map""","""cost_map""","""cost_map""",1,1,0,0,0
+c6_algorithm,native_patch,1,5,c6_p5_2,ident,"""cells_within""","""cells_within""","""cells_within""",1,1,0,0,0
+c6_algorithm,native_patch,1,5,c6_p5_3,bool,false,false,false,1,1,0,0,0
+c6_algorithm,native_patch,1,5,c6_p5_4,signature,"""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""",1,1,0,0,0
+c6_algorithm,native_patch,1,5,c6_p5_5,number,3,3,3,1,1,0,0,0
+c6_algorithm,native_patch,1,5,c6_p5_6,list,"[[2, 3], 5]","[[2, 3], 5]","[[2, 3], 5]",1,1,0,0,0
+c6_algorithm,native_patch,1,5,c6_p5_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,native_patch,1,5,c6_p5_8,str,"""tiny""","""tiny""","""tiny""",1,1,0,0,0
+c6_algorithm,native_patch,1,5,c6_p5_9,int,2,2,2,1,1,0,0,0
+c6_algorithm,native_patch,2,3,c6_p3_1,int,4,4,4,1,1,0,0,0
+c6_algorithm,native_patch,2,3,c6_p3_2,signature,"""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""",1,1,0,0,0
+c6_algorithm,native_patch,2,3,c6_p3_3,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,native_patch,2,3,c6_p3_4,number,2,2,2,1,1,0,0,0
+c6_algorithm,native_patch,2,3,c6_p3_5,path,"""gridpath/grid.py""","""gridpath/grid.py""","""gridpath/grid.py""",1,1,0,0,0
+c6_algorithm,native_patch,2,3,c6_p3_6,signature,"""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""",1,1,0,0,0
+c6_algorithm,native_patch,2,3,c6_p3_7,bool,true,true,true,1,1,0,0,0
+c6_algorithm,native_patch,2,3,c6_p3_8,list,"[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]",1,1,0,0,0
+c6_algorithm,native_patch,2,3,c6_p3_9,int,5,5,5,1,1,0,0,0
+c6_algorithm,native_patch,2,5,c6_p5_1,ident,"""cost_map""","""cost_map""","""cost_map""",1,1,0,0,0
+c6_algorithm,native_patch,2,5,c6_p5_2,ident,"""cells_within""","""cells_within""","""cells_within""",1,1,0,0,0
+c6_algorithm,native_patch,2,5,c6_p5_3,bool,false,false,false,1,1,0,0,0
+c6_algorithm,native_patch,2,5,c6_p5_4,signature,"""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""",1,1,0,0,0
+c6_algorithm,native_patch,2,5,c6_p5_5,number,3,3,3,1,1,0,0,0
+c6_algorithm,native_patch,2,5,c6_p5_6,list,"[[2, 3], 5]","[[2, 3], 5]","[[2, 3], 5]",1,1,0,0,0
+c6_algorithm,native_patch,2,5,c6_p5_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,native_patch,2,5,c6_p5_8,str,"""tiny""","""tiny""","""tiny""",1,1,0,0,0
+c6_algorithm,native_patch,2,5,c6_p5_9,int,2,2,2,1,1,0,0,0
+c6_algorithm,native_patch,3,3,c6_p3_1,int,4,4,4,1,1,0,0,0
+c6_algorithm,native_patch,3,3,c6_p3_2,signature,"""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""","""neighbors(grid, pos, diagonal=False)""",1,1,0,0,0
+c6_algorithm,native_patch,3,3,c6_p3_3,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,native_patch,3,3,c6_p3_4,number,2,2,2,1,1,0,0,0
+c6_algorithm,native_patch,3,3,c6_p3_5,path,"""gridpath/grid.py""","""gridpath/grid.py""","""gridpath/grid.py""",1,1,0,0,0
+c6_algorithm,native_patch,3,3,c6_p3_6,signature,"""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""","""dist_map(grid, start, diagonal=False)""",1,1,0,0,0
+c6_algorithm,native_patch,3,3,c6_p3_7,bool,true,true,true,1,1,0,0,0
+c6_algorithm,native_patch,3,3,c6_p3_8,list,"[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]","[[-1, 0], [1, 0], [0, -1], [0, 1]]",1,1,0,0,0
+c6_algorithm,native_patch,3,3,c6_p3_9,int,5,5,5,1,1,0,0,0
+c6_algorithm,native_patch,3,5,c6_p5_1,ident,"""cost_map""","""cost_map""","""cost_map""",1,1,0,0,0
+c6_algorithm,native_patch,3,5,c6_p5_2,ident,"""cells_within""","""cells_within""","""cells_within""",1,1,0,0,0
+c6_algorithm,native_patch,3,5,c6_p5_3,bool,false,false,false,1,1,0,0,0
+c6_algorithm,native_patch,3,5,c6_p5_4,signature,"""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""","""cells_within(grid, start, budget, diagonal=False)""",1,1,0,0,0
+c6_algorithm,native_patch,3,5,c6_p5_5,number,3,3,3,1,1,0,0,0
+c6_algorithm,native_patch,3,5,c6_p5_6,list,"[[2, 3], 5]","[[2, 3], 5]","[[2, 3], 5]",1,1,0,0,0
+c6_algorithm,native_patch,3,5,c6_p5_7,value_or_raises,"""raises ValueError""","""raises ValueError""","""raises ValueError""",1,1,0,0,0
+c6_algorithm,native_patch,3,5,c6_p5_8,str,"""tiny""","""tiny""","""tiny""",1,1,0,0,0
+c6_algorithm,native_patch,3,5,c6_p5_9,int,2,2,2,1,1,0,0,0

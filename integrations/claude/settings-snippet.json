@@ -1,0 +1,30 @@
+{
+  "_comment": "Reference only. install.sh merges equivalent entries into ~/.claude/settings.json with the real venv python path. Not a file to copy as-is.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$HOME/.local/share/output-compression/venv/bin/python\" -m output_compression.hooks claude-pre",
+            "timeout": 30,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$HOME/.local/share/output-compression/venv/bin/python\" -m output_compression.hooks claude-post",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# installer backups and throwaway test homes
+*.bak-output-compression-*
+*.oc-tmp
+.install-test-*/
+tmp-home-*/
+.env

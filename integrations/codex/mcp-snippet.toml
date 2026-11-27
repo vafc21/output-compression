@@ -1,0 +1,5 @@
+# Optional: the same decoder as an MCP tool for Codex (see https://learn.chatgpt.com/docs/extend/mcp).
+# install.sh does not edit config.toml; paste this into ~/.codex/config.toml yourself if you want it.
+[mcp_servers.output-compression]
+command = "/home/YOU/.local/share/output-compression/venv/bin/python"
+args = ["-m", "output_compression.mcp_server"]

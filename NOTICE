@@ -1,0 +1,10 @@
+output-compression
+==================
+
+This is a private repository. No open-source (or any other) license has been chosen for it.
+All rights are reserved by the repository owner until a license is added. There is deliberately
+no LICENSE file: do not assume MIT, Apache or any other terms apply.
+
+The benchmark numbers in docs/ and results/ come from one model, small Python tasks and n=3 per
+cell; see docs/REPORT.md for limits. Third-party work referenced in docs/PRIOR-ART.md belongs to
+its authors and is linked, not copied.

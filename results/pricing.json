@@ -1,0 +1,24 @@
+{
+ "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+ "fetched_utc": "2026-11-27T06:47:46Z",
+ "note": "Public API list prices (USD per million tokens) copied from the 'Model pricing' table. The benchmark ran through the Claude Code CLI on a subscription, so no money is spent; these prices only turn measured token counts into an ESTIMATE of what the same traffic would cost at API list price.",
+ "models": {
+  "claude-sonnet-5-5": {
+   "display": "Claude Sonnet 5.5",
+   "input": 2,
+   "cache_write_5m": 2.5,
+   "cache_write_1h": 4,
+   "cache_read": 0.1,
+   "output": 10,
+   "footnote": "cache hits priced at 0.05x base input"
+  },
+  "claude-sonnet-5": {
+   "display": "Claude Sonnet 5",
+   "input": 2,
+   "cache_write_5m": 2.5,
+   "cache_write_1h": 4,
+   "cache_read": 0.2,
+   "output": 10
+  }
+ }
+}

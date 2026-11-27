@@ -1,0 +1,30 @@
+{
+  "_comment": "Reference only. install.sh merges equivalent entries into ~/.codex/hooks.json with the real venv python path. Codex asks you to review/trust new hooks in /hooks.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$HOME/.local/share/output-compression/venv/bin/python\" -m output_compression.hooks codex-pre",
+            "timeout": 30,
+            "statusMessage": "Expanding compact edit"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$HOME/.local/share/output-compression/venv/bin/python\" -m output_compression.hooks codex-post",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,868 @@
+{
+ "status": "measured",
+ "model": "claude-sonnet-5-5",
+ "tool": "Claude Code CLI (claude -p --output-format json --tools '' --strict-mcp-config --setting-sources '')",
+ "n_runs": 54,
+ "n_calls": 407,
+ "tasks": [
+  "c1_feature",
+  "c2_refactor",
+  "c3_bugfix",
+  "c4_datamodel",
+  "c5_cliconfig",
+  "c6_algorithm"
+ ],
+ "reps": [
+  "1",
+  "2",
+  "3"
+ ],
+ "runs_per_arm": {
+  "compact": 18,
+  "compact_expanded": 18,
+  "native_patch": 18
+ },
+ "definitions": {
+  "run": "one (task, arm, rep); all its calls (edit, retry, probe)",
+  "probe_accuracy": "correct / probes with a computable truth, per checkpoint call; primary = truth from the ACTUAL working tree, _ref = truth from the reference tree; bad JSON in the answer = all wrong; truth errors excluded",
+  "final_pass": "turn-5 grade tests pass on the final tree; a turn whose both replies failed counts as NOT passed (reference was applied instead)",
+  "first_try_malformed_rate": "edit calls (first attempt of a turn) whose reply did not parse/apply / turns",
+  "runs_with_a_retry": "share of runs with at least one retry call",
+  "failed_turn_rate": "turns where the retry also failed (reference solution applied) / turns",
+  "output_tokens / total_input / wall_s": "summed over all calls of the run; total_input = fresh + cache_read + cache_creation",
+  "est_usd": "ESTIMATE = CLI token counts x list prices of claude-sonnet-5-5 from pricing.json (cache writes priced as 1h writes); subscription use spends no money",
+  "spread": "median with IQR (q1, q3; inclusive quartiles) and min-max over runs"
+ },
+ "by_arm": {
+  "compact": {
+   "n_runs": 18,
+   "n_calls": 134,
+   "n_turns_total": 90,
+   "acc3": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.9,
+    "max": 1.0
+   },
+   "acc3_ref": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.9,
+    "max": 1.0
+   },
+   "acc5": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.9,
+    "max": 1.0
+   },
+   "acc5_ref": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "acc_both": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.9,
+    "max": 1.0
+   },
+   "output_tokens": {
+    "n": 18,
+    "median": 4881.0,
+    "q1": 4230.75,
+    "q3": 5353.25,
+    "min": 1941.0,
+    "max": 6750.0
+   },
+   "output_tokens_edit_calls": {
+    "n": 18,
+    "median": 3581.5,
+    "q1": 3052.5,
+    "q3": 4047.5,
+    "min": 1583.0,
+    "max": 5431.0
+   },
+   "total_input": {
+    "n": 18,
+    "median": 47381.5,
+    "q1": 43757.5,
+    "q3": 50677.25,
+    "min": 38627.0,
+    "max": 57617.0
+   },
+   "wall_s": {
+    "n": 18,
+    "median": 42.638000000000005,
+    "q1": 38.451,
+    "q3": 49.3545,
+    "min": 24.106,
+    "max": 99.975
+   },
+   "est_usd": {
+    "n": 18,
+    "median": 0.15767025,
+    "q1": 0.145746,
+    "q3": 0.1696967,
+    "min": 0.10288270000000001,
+    "max": 0.20333510000000002
+   },
+   "cli_cost_usd": {
+    "n": 18,
+    "median": 0.15767025,
+    "q1": 0.145746,
+    "q3": 0.1696967,
+    "min": 0.1028827,
+    "max": 0.2033351
+   },
+   "final_pass_rate_pct": 83.3,
+   "first_try_malformed_rate_pct": 8.9,
+   "runs_with_a_retry_pct": 44.4,
+   "retry_calls": 8,
+   "failed_turn_rate_pct": 0.0,
+   "failed_turns": 0,
+   "fullfile_fallbacks_total": 0,
+   "probe_calls_json_not_ok": 0
+  },
+  "compact_expanded": {
+   "n_runs": 18,
+   "n_calls": 137,
+   "n_turns_total": 90,
+   "acc3": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.9,
+    "max": 1.0
+   },
+   "acc3_ref": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.9,
+    "max": 1.0
+   },
+   "acc5": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "acc5_ref": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "acc_both": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.95,
+    "max": 1.0
+   },
+   "output_tokens": {
+    "n": 18,
+    "median": 3971.5,
+    "q1": 3406.0,
+    "q3": 5223.0,
+    "min": 1744.0,
+    "max": 9528.0
+   },
+   "output_tokens_edit_calls": {
+    "n": 18,
+    "median": 3042.5,
+    "q1": 2575.25,
+    "q3": 4422.0,
+    "min": 1387.0,
+    "max": 8428.0
+   },
+   "total_input": {
+    "n": 18,
+    "median": 47311.5,
+    "q1": 44090.75,
+    "q3": 57908.75,
+    "min": 40420.0,
+    "max": 79704.0
+   },
+   "wall_s": {
+    "n": 18,
+    "median": 37.6445,
+    "q1": 32.36375,
+    "q3": 46.144499999999994,
+    "min": 22.073,
+    "max": 77.081
+   },
+   "est_usd": {
+    "n": 18,
+    "median": 0.15239165,
+    "q1": 0.1398731,
+    "q3": 0.20391912500000003,
+    "min": 0.0319997,
+    "max": 0.3054635
+   },
+   "cli_cost_usd": {
+    "n": 18,
+    "median": 0.15239165,
+    "q1": 0.1398731,
+    "q3": 0.20391912499999998,
+    "min": 0.031999700000000006,
+    "max": 0.3054635
+   },
+   "final_pass_rate_pct": 100.0,
+   "first_try_malformed_rate_pct": 12.2,
+   "runs_with_a_retry_pct": 44.4,
+   "retry_calls": 11,
+   "failed_turn_rate_pct": 1.1,
+   "failed_turns": 1,
+   "fullfile_fallbacks_total": 0,
+   "probe_calls_json_not_ok": 0
+  },
+  "native_patch": {
+   "n_runs": 18,
+   "n_calls": 136,
+   "n_turns_total": 90,
+   "acc3": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.9,
+    "max": 1.0
+   },
+   "acc3_ref": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.9,
+    "max": 1.0
+   },
+   "acc5": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "acc5_ref": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "acc_both": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "min": 0.95,
+    "max": 1.0
+   },
+   "output_tokens": {
+    "n": 18,
+    "median": 4154.0,
+    "q1": 2747.25,
+    "q3": 4383.25,
+    "min": 1743.0,
+    "max": 4892.0
+   },
+   "output_tokens_edit_calls": {
+    "n": 18,
+    "median": 3049.5,
+    "q1": 2309.75,
+    "q3": 3352.25,
+    "min": 1385.0,
+    "max": 3877.0
+   },
+   "total_input": {
+    "n": 18,
+    "median": 42402.5,
+    "q1": 35931.75,
+    "q3": 43880.75,
+    "min": 31365.0,
+    "max": 50383.0
+   },
+   "wall_s": {
+    "n": 18,
+    "median": 32.716499999999996,
+    "q1": 26.08625,
+    "q3": 35.53825,
+    "min": 20.756999999999998,
+    "max": 41.979
+   },
+   "est_usd": {
+    "n": 18,
+    "median": 0.1723228,
+    "q1": 0.1320259,
+    "q3": 0.182985425,
+    "min": 0.08769400000000001,
+    "max": 0.2051103
+   },
+   "cli_cost_usd": {
+    "n": 18,
+    "median": 0.1723228,
+    "q1": 0.1320259,
+    "q3": 0.182985425,
+    "min": 0.08769400000000001,
+    "max": 0.2051103
+   },
+   "final_pass_rate_pct": 94.4,
+   "first_try_malformed_rate_pct": 11.1,
+   "runs_with_a_retry_pct": 38.9,
+   "retry_calls": 10,
+   "failed_turn_rate_pct": 0.0,
+   "failed_turns": 0,
+   "fullfile_fallbacks_total": 0,
+   "probe_calls_json_not_ok": 0
+  }
+ },
+ "by_task_mean_accuracy": {
+  "c1_feature": {
+   "compact": {
+    "n": 3,
+    "acc3": 0.9667,
+    "acc5": 1.0,
+    "acc3_ref": 0.9333,
+    "acc5_ref": 1.0
+   },
+   "compact_expanded": {
+    "n": 3,
+    "acc3": 0.9667,
+    "acc5": 1.0,
+    "acc3_ref": 0.9667,
+    "acc5_ref": 1.0
+   },
+   "native_patch": {
+    "n": 3,
+    "acc3": 0.9667,
+    "acc5": 1.0,
+    "acc3_ref": 0.9667,
+    "acc5_ref": 1.0
+   }
+  },
+  "c2_refactor": {
+   "compact": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   },
+   "compact_expanded": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   },
+   "native_patch": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   }
+  },
+  "c3_bugfix": {
+   "compact": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   },
+   "compact_expanded": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   },
+   "native_patch": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   }
+  },
+  "c4_datamodel": {
+   "compact": {
+    "n": 3,
+    "acc3": 0.9667,
+    "acc5": 0.9667,
+    "acc3_ref": 0.9667,
+    "acc5_ref": 1.0
+   },
+   "compact_expanded": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   },
+   "native_patch": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   }
+  },
+  "c5_cliconfig": {
+   "compact": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   },
+   "compact_expanded": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   },
+   "native_patch": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   }
+  },
+  "c6_algorithm": {
+   "compact": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   },
+   "compact_expanded": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   },
+   "native_patch": {
+    "n": 3,
+    "acc3": 1.0,
+    "acc5": 1.0,
+    "acc3_ref": 1.0,
+    "acc5_ref": 1.0
+   }
+  }
+ },
+ "paired_comparisons_actual_truth": {
+  "A_vs_C": {
+   "acc3": {
+    "n_pairs": 18,
+    "mean_diff": -0.005555555555555554,
+    "median_diff": 0.0,
+    "wins": 1,
+    "losses": 2,
+    "ties": 15,
+    "sign_test_p_two_sided": 1.0,
+    "min_possible_p_with_this_many_untied_pairs": 0.25,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.022222222222222216,
+     0.011111111111111108
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   },
+   "acc5": {
+    "n_pairs": 18,
+    "mean_diff": -0.005555555555555554,
+    "median_diff": 0.0,
+    "wins": 0,
+    "losses": 1,
+    "ties": 17,
+    "sign_test_p_two_sided": 1.0,
+    "min_possible_p_with_this_many_untied_pairs": 1.0,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.016666666666666663,
+     0.0
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   },
+   "acc_both": {
+    "n_pairs": 18,
+    "mean_diff": -0.005555555555555554,
+    "median_diff": 0.0,
+    "wins": 1,
+    "losses": 2,
+    "ties": 15,
+    "sign_test_p_two_sided": 1.0,
+    "min_possible_p_with_this_many_untied_pairs": 0.25,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.019444444444444445,
+     0.00555555555555556
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   }
+  },
+  "B_vs_C": {
+   "acc3": {
+    "n_pairs": 18,
+    "mean_diff": 0.0,
+    "median_diff": 0.0,
+    "wins": 1,
+    "losses": 1,
+    "ties": 16,
+    "sign_test_p_two_sided": 1.0,
+    "min_possible_p_with_this_many_untied_pairs": 0.5,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.016666666666666663,
+     0.016666666666666663
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   },
+   "acc5": {
+    "n_pairs": 18,
+    "mean_diff": 0.0,
+    "median_diff": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 18,
+    "sign_test_p_two_sided": null,
+    "min_possible_p_with_this_many_untied_pairs": null,
+    "bootstrap95_ci_of_mean_diff": [
+     0.0,
+     0.0
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   },
+   "acc_both": {
+    "n_pairs": 18,
+    "mean_diff": 0.0,
+    "median_diff": 0.0,
+    "wins": 1,
+    "losses": 1,
+    "ties": 16,
+    "sign_test_p_two_sided": 1.0,
+    "min_possible_p_with_this_many_untied_pairs": 0.5,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.00833333333333334,
+     0.00833333333333334
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   }
+  },
+  "A_vs_B": {
+   "acc3": {
+    "n_pairs": 18,
+    "mean_diff": -0.005555555555555554,
+    "median_diff": 0.0,
+    "wins": 1,
+    "losses": 2,
+    "ties": 15,
+    "sign_test_p_two_sided": 1.0,
+    "min_possible_p_with_this_many_untied_pairs": 0.25,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.022222222222222216,
+     0.011111111111111108
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   },
+   "acc5": {
+    "n_pairs": 18,
+    "mean_diff": -0.005555555555555554,
+    "median_diff": 0.0,
+    "wins": 0,
+    "losses": 1,
+    "ties": 17,
+    "sign_test_p_two_sided": 1.0,
+    "min_possible_p_with_this_many_untied_pairs": 1.0,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.016666666666666663,
+     0.0
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   },
+   "acc_both": {
+    "n_pairs": 18,
+    "mean_diff": -0.005555555555555554,
+    "median_diff": 0.0,
+    "wins": 1,
+    "losses": 2,
+    "ties": 15,
+    "sign_test_p_two_sided": 1.0,
+    "min_possible_p_with_this_many_untied_pairs": 0.25,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.019444444444444445,
+     0.00555555555555556
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   }
+  }
+ },
+ "paired_comparisons_reference_truth": {
+  "A_vs_C": {
+   "acc3_ref": {
+    "n_pairs": 18,
+    "mean_diff": -0.011111111111111108,
+    "median_diff": 0.0,
+    "wins": 0,
+    "losses": 2,
+    "ties": 16,
+    "sign_test_p_two_sided": 0.5,
+    "min_possible_p_with_this_many_untied_pairs": 0.5,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.027777777777777773,
+     0.0
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   },
+   "acc5_ref": {
+    "n_pairs": 18,
+    "mean_diff": 0.0,
+    "median_diff": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 18,
+    "sign_test_p_two_sided": null,
+    "min_possible_p_with_this_many_untied_pairs": null,
+    "bootstrap95_ci_of_mean_diff": [
+     0.0,
+     0.0
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   }
+  },
+  "B_vs_C": {
+   "acc3_ref": {
+    "n_pairs": 18,
+    "mean_diff": 0.0,
+    "median_diff": 0.0,
+    "wins": 1,
+    "losses": 1,
+    "ties": 16,
+    "sign_test_p_two_sided": 1.0,
+    "min_possible_p_with_this_many_untied_pairs": 0.5,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.016666666666666663,
+     0.016666666666666663
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   },
+   "acc5_ref": {
+    "n_pairs": 18,
+    "mean_diff": 0.0,
+    "median_diff": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 18,
+    "sign_test_p_two_sided": null,
+    "min_possible_p_with_this_many_untied_pairs": null,
+    "bootstrap95_ci_of_mean_diff": [
+     0.0,
+     0.0
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   }
+  },
+  "A_vs_B": {
+   "acc3_ref": {
+    "n_pairs": 18,
+    "mean_diff": -0.011111111111111108,
+    "median_diff": 0.0,
+    "wins": 1,
+    "losses": 3,
+    "ties": 14,
+    "sign_test_p_two_sided": 0.625,
+    "min_possible_p_with_this_many_untied_pairs": 0.125,
+    "bootstrap95_ci_of_mean_diff": [
+     -0.033333333333333326,
+     0.011111111111111108
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   },
+   "acc5_ref": {
+    "n_pairs": 18,
+    "mean_diff": 0.0,
+    "median_diff": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 18,
+    "sign_test_p_two_sided": null,
+    "min_possible_p_with_this_many_untied_pairs": null,
+    "bootstrap95_ci_of_mean_diff": [
+     0.0,
+     0.0
+    ],
+    "bootstrap": "percentile, 10000 resamples of the pairs, seed 20261127"
+   }
+  }
+ },
+ "paired_note": "unit of pairing = (task, rep); diff = first arm minus second; wins = first arm more accurate. n_pairs is small: an exact two-sided sign test cannot go below 2/2^n for n untied pairs, so read mean diff and CI, not only p. 6 tasks x 3 reps = 18 pairs at most; tasks share their model/prompt so pairs are not independent draws of 'tasks in general'.",
+ "answers_by_type": {
+  "compact": {
+   "bool": {
+    "n_answers": 33,
+    "correct": 32,
+    "truth_errors": 0
+   },
+   "ident": {
+    "n_answers": 36,
+    "correct": 34,
+    "truth_errors": 2
+   },
+   "int": {
+    "n_answers": 69,
+    "correct": 65,
+    "truth_errors": 3
+   },
+   "list": {
+    "n_answers": 42,
+    "correct": 31,
+    "truth_errors": 10
+   },
+   "number": {
+    "n_answers": 33,
+    "correct": 33,
+    "truth_errors": 0
+   },
+   "path": {
+    "n_answers": 24,
+    "correct": 24,
+    "truth_errors": 0
+   },
+   "signature": {
+    "n_answers": 42,
+    "correct": 37,
+    "truth_errors": 5
+   },
+   "str": {
+    "n_answers": 30,
+    "correct": 27,
+    "truth_errors": 3
+   },
+   "value_or_raises": {
+    "n_answers": 39,
+    "correct": 33,
+    "truth_errors": 6
+   }
+  },
+  "compact_expanded": {
+   "bool": {
+    "n_answers": 33,
+    "correct": 33,
+    "truth_errors": 0
+   },
+   "ident": {
+    "n_answers": 36,
+    "correct": 36,
+    "truth_errors": 0
+   },
+   "int": {
+    "n_answers": 69,
+    "correct": 69,
+    "truth_errors": 0
+   },
+   "list": {
+    "n_answers": 42,
+    "correct": 39,
+    "truth_errors": 2
+   },
+   "number": {
+    "n_answers": 33,
+    "correct": 33,
+    "truth_errors": 0
+   },
+   "path": {
+    "n_answers": 24,
+    "correct": 24,
+    "truth_errors": 0
+   },
+   "signature": {
+    "n_answers": 42,
+    "correct": 42,
+    "truth_errors": 0
+   },
+   "str": {
+    "n_answers": 30,
+    "correct": 29,
+    "truth_errors": 1
+   },
+   "value_or_raises": {
+    "n_answers": 39,
+    "correct": 37,
+    "truth_errors": 2
+   }
+  },
+  "native_patch": {
+   "bool": {
+    "n_answers": 33,
+    "correct": 33,
+    "truth_errors": 0
+   },
+   "ident": {
+    "n_answers": 36,
+    "correct": 36,
+    "truth_errors": 0
+   },
+   "int": {
+    "n_answers": 69,
+    "correct": 69,
+    "truth_errors": 0
+   },
+   "list": {
+    "n_answers": 42,
+    "correct": 41,
+    "truth_errors": 0
+   },
+   "number": {
+    "n_answers": 33,
+    "correct": 33,
+    "truth_errors": 0
+   },
+   "path": {
+    "n_answers": 24,
+    "correct": 24,
+    "truth_errors": 0
+   },
+   "signature": {
+    "n_answers": 42,
+    "correct": 42,
+    "truth_errors": 0
+   },
+   "str": {
+    "n_answers": 30,
+    "correct": 30,
+    "truth_errors": 0
+   },
+   "value_or_raises": {
+    "n_answers": 39,
+    "correct": 39,
+    "truth_errors": 0
+   }
+  }
+ },
+ "probe_answers_after_a_failed_turn": 18,
+ "estimate_note": "ESTIMATE: tokens x public list price; thinking = CLI default (not controlled); durations are per-call wall clock summed over the run"
+}
