@@ -53,7 +53,7 @@ flowchart LR
 Needs bash and Python 3.10+. Installs for whatever of `claude` / `codex` is on your PATH. User-level config only, no sudo.
 
 ```sh
-gh repo clone vafc21/output-compression   # placeholder: the private repo does not exist yet
+gh repo clone vafc21/output-compression
 cd output-compression
 ./install.sh --dry-run     # shows exactly what would change; changes nothing
 ./install.sh               # installs
