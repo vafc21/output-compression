@@ -4,7 +4,7 @@ Let a coding model write **less** when it edits code, and let a small local prog
 
 The model emits a compact edit program in a format called **CF** (anchored replace/insert/delete ops, copy-by-reference, a small macro dictionary). A deterministic local decoder expands it and applies it to your files. In the default mode the model's context then gets a **normal diff** of what changed, not the compact program ("expanded history"). It plugs into **Claude Code** and **Codex CLI** through their documented hook extension points, plus an optional MCP tool.
 
-> Private repository. **No license has been chosen** (see [NOTICE](NOTICE)).
+> Private repository. Licensed under the [MIT License](LICENSE).
 > Honest status: the format and decoder were benchmarked; the hooks, MCP tool and installer are new, unit- and installer-tested in a throwaway HOME, and **not yet tried in a live Claude Code or Codex session**. See [What is and is not tested](#what-is-and-is-not-tested).
 
 ## Results (from [docs/REPORT.md](docs/REPORT.md))
@@ -129,4 +129,4 @@ Docs: [REPORT](docs/REPORT.md) (full write-up and limits) | [GRAMMAR](docs/GRAMM
 
 ## License
 
-None chosen. This is a private repository; all rights reserved until a license is added.
+[MIT](LICENSE) © 2026 Vladimir Petrosyan
