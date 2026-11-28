@@ -4,6 +4,25 @@
 
 > **Honest status:** the recipe format was measured in a benchmark (numbers below). The parts that hook it into Claude Code and Codex are new. They pass unit tests and an installer test in a throwaway home folder, but **nobody has tried them in a real Claude Code or Codex session yet.**
 
+## Install (one line)
+
+```sh
+gh repo clone vafc21/output-compression && cd output-compression && ./install.sh
+```
+
+- **This repo is private**, so you need a GitHub login that can see it. If `gh` is not signed in yet, run `gh auth login` first. (If you don't have `gh`: https://cli.github.com)
+- **No flags needed.** The installer checks your computer first (Python 3.10 or newer, bash), finds Claude Code and/or Codex by itself, backs up every settings file before it changes it, and tests itself at the end. If something is missing, it tells you in plain English how to fix it.
+- **Then:** restart Claude Code (or open a new session). If you use Codex, start it, type `/hooks` and trust the new output-compression hooks (Codex skips hooks you have not trusted).
+- **That's it.** You don't have to do anything different. The AI decides when a compact edit is worth it and makes normal edits the rest of the time.
+
+| Want to... | Run |
+|---|---|
+| See what it would change first, changing nothing | `./install.sh --dry-run` |
+| Check that it still works | `./install.sh --check` |
+| Remove it (only what it added; your other settings stay) | `./install.sh --uninstall` |
+
+Works on Linux and macOS. No sudo.
+
 ## Does it help me?
 
 | Your situation | Will it help? |
@@ -75,33 +94,10 @@ That is why, by default, the tool shows the AI a normal diff of what changed rig
 
 ![Comprehension benchmark: probe accuracy, final pass rate, malformed replies, tokens, latency, cost estimate](results/chart-comprehension.png)
 
-## Install
-
-You need: Linux or macOS, `bash`, Python 3.10 or newer, and Claude Code and/or Codex installed. No sudo. Copy and paste:
-
-```sh
-gh repo clone vafc21/output-compression
-cd output-compression
-./install.sh --dry-run     # shows what it would change; changes nothing
-./install.sh               # installs
-```
-
-Then:
-1. **Claude Code:** restart it (or open a new session).
-2. **Codex:** start it, run `/hooks`, and trust the new output-compression hooks. Codex skips hooks you have not trusted.
-
-That's it. You don't have to do anything different. The AI decides when a compact edit is worth it and makes normal edits the rest of the time.
-
-**Uninstall:**
-```sh
-./install.sh --uninstall
-```
-This removes only what the installer added. Your other settings stay as they were.
-
 ## Limits (please read)
 
 - **Tiny edits:** for one-line fixes it can cost *more* than a normal edit. The AI is told to make a normal edit for those.
-- **If the install breaks, Claude Code edits are blocked:** to be safe, Claude Code stops a file write if the tool crashes, rather than saving garbled text. So if its private Python ever breaks (for example after a system Python upgrade), every Write and Edit is blocked until you re-run `./install.sh` or run `./install.sh --uninstall`.
+- **If the tool breaks, your edits keep working.** If its private Python goes missing (for example after a system Python upgrade), or the hook crashes or times out, it steps aside and Claude Code / Codex make normal edits as usual. The catch: if the AI sends a recipe while the hook is not running, Claude Code can save the raw recipe text into the file. The AI is told to watch for this (every real compact edit is followed by an "output-compression expanded..." note) and to redo the file with a normal edit if the note is missing. Run `./install.sh --check` to see whether everything works. A broken recipe is always refused when the hook *is* running, so it is never written into a file.
 - **Not tried live:** unit-tested and installer-tested only. No real Claude Code or Codex session has run these hooks yet.
 - **The compact recipe stays in the chat history** next to the normal diff. The AI's own message can't be rewritten (see [docs/HOOKS.md](docs/HOOKS.md)).
 - **Small benchmark:** one model, one language (Python), small projects, n = 3. Treat the numbers as an early result.
@@ -119,6 +115,7 @@ This removes only what the installer added. Your other settings stay as they wer
 | **Claude Code** | Anthropic's AI coding assistant that runs in your terminal. |
 | **Codex** | OpenAI's AI coding assistant that runs in your terminal. |
 | **CLI** | Command-line interface: a program you run by typing commands in a terminal. |
+| **Fail open** | If this tool breaks, it steps aside so your normal edits keep working, instead of blocking them. |
 
 ---
 
@@ -128,10 +125,13 @@ This removes only what the installer added. Your other settings stay as they wer
 
 - `--claude-only` / `--codex-only`: set up just one of them (by default it sets up whichever is on your PATH).
 - `--with-mcp`: also register the `apply_compact` MCP tool with Claude Code (through `claude mcp add --scope user`).
+- `--check` (or `--doctor`): checks the private Python, the hook entries, the instruction blocks, and runs a tiny compact edit through the installed hook in a temporary folder (never your project). Exit 0 if healthy, otherwise a numbered fix list.
+- `PYTHON=python3.12 ./install.sh` picks a specific Python. `NO_COLOR=1` turns colors off (they are also off when the output is not a terminal).
+- Without `gh`: `git clone` the repo with any login that can see it, then run `./install.sh` inside it.
 
 What the installer does:
 1. Creates a private Python environment at `~/.local/share/output-compression/venv` and installs the package there. The hooks use that Python, not your system one.
-2. Adds two hook entries to `~/.claude/settings.json` and/or `~/.codex/hooks.json`. It also adds a short, clearly marked instruction block (about 2.5 KB) to `~/.claude/CLAUDE.md` and/or `~/.codex/AGENTS.md` that teaches the AI the format. The benchmark used a longer prompt, so the real extra input cost of this shorter block has not been measured.
+2. Adds two hook entries to `~/.claude/settings.json` and/or `~/.codex/hooks.json`. It also adds a short, clearly marked instruction block (under 3 KB) to `~/.claude/CLAUDE.md` and/or `~/.codex/AGENTS.md` that teaches the AI the format. The benchmark used a longer prompt, so the real extra input cost of this shorter block has not been measured.
 3. Respects `$CLAUDE_CONFIG_DIR` and `$CODEX_HOME`. Before it edits any config file, it saves a copy next to it as `<file>.bak-output-compression-YYYYMMDD-HHMMSS`. Running it again leaves the config files byte-for-byte the same (it does refresh the private environment).
 
 Uninstall removes only this installer's entries. It finds its hook handlers by `output_compression.hooks` in their command and its instruction blocks by the `output-compression:begin/end` markers. Files the installer created are deleted if nothing else is in them, the MCP registration is removed if the installer made one, and `~/.local/share/output-compression` is deleted. Backups are left in place.
@@ -160,7 +160,7 @@ def new_name(x):
 %end
 ```
 
-- **Claude Code:** a PreToolUse hook on Write and Edit swaps the compact input for the expanded one, and a PostToolUse hook adds the diff. The program goes in as the full `content` of a Write call for that one file (or through the MCP tool for several files). The hook entry uses `onFailure: "block"`, so a crashed decoder cannot let raw compact text be written. For ordinary edits the script exits 0 and prints nothing.
+- **Claude Code:** a PreToolUse hook on Write and Edit swaps the compact input for the expanded one, and a PostToolUse hook adds the diff. The program goes in as the full `content` of a Write call for that one file (or through the MCP tool for several files). The hooks **fail open**: the script always exits 0, and the entry has no `onFailure: "block"`, so a missing Python, a crash or a timeout never blocks an ordinary Write/Edit. A compact program that cannot be applied safely is refused ("deny"), never written. Details and the trade-off: [docs/HOOKS.md](docs/HOOKS.md).
 - **Codex:** a PreToolUse hook on `apply_patch` rewrites a compact program into a real `*** Begin Patch` body, and a PostToolUse hook adds the diff. The Pre hook answers `permissionDecision: "allow"` (required for a rewrite). The Codex docs do not say whether that skips the approval prompt, so do not rely on Codex asking first.
 - **MCP (optional):** `apply_compact` takes a program, applies it atomically and returns the diff. This is the cleanest route for several files or deletes.
 - **Not CF, not touched:** ordinary Write/Edit calls and normal patches pass through exactly as sent. Malformed CF is refused with an error and never written to a file.
@@ -169,13 +169,13 @@ def new_name(x):
 
 ### What is and is not tested
 
-- **Tested (pytest):** the decoder/encoder (the 103 prototype tests), the path and symlink sandbox, atomic apply and rollback, hook input/output for Claude Code and Codex (compact to expanded input, non-CF pass-through, malformed CF blocked and never written, path escape rejected, diff returned afterwards), the MCP server, config merge/uninstall, and the full installer cycle (dry run, install, re-install, uninstall, backups, preserved settings) against a throwaway HOME with stub `claude`/`codex` programs.
+- **Tested (pytest):** the decoder/encoder (the 103 prototype tests), the path and symlink sandbox, atomic apply and rollback, hook input/output for Claude Code and Codex (compact to expanded input, non-CF pass-through, malformed CF blocked and never written, path escape rejected, diff returned afterwards), the MCP server, config merge/uninstall, fail-open behaviour (crash, unreadable input, missing Python), the `--check` doctor, prerequisite messages, and the full installer cycle (dry run, install, check, re-install, uninstall, backups, preserved settings) against a throwaway HOME with stub `claude`/`codex` programs.
 - **Not tested:** a real Claude Code or Codex session with these hooks. The hook contracts follow the vendors' documentation, and some details are undocumented (for example whether Edit validates `old_string` before or after PreToolUse hooks; whether a Codex model can send non-patch text to `apply_patch`). Neither the token savings through hooks nor the accuracy effect of "diff after the call" has been measured.
 - Python 3.10+, Linux/macOS shell. The test run used Python 3.14 on Linux. Windows is not supported by `install.sh`.
 
 ### Fine print
 
-- On Codex there is no `onFailure` setting: if the hook times out or cannot start, the raw recipe can reach `apply_patch`, which should reject it as an invalid patch (not verified; see [docs/HOOKS.md](docs/HOOKS.md)).
+- On Codex, if the hook times out or cannot start, the raw recipe reaches `apply_patch`, which should reject it as an invalid patch (not verified; see [docs/HOOKS.md](docs/HOOKS.md)). Normal patches are never blocked.
 - Savings need the current file contents to be visible to the model. Line numbers drift, so prefer anchors.
 - Project directory: the tools refuse to run with a filesystem root or your home directory as the project. Symlink aliases of one file in one program are rejected. CRLF handling through Codex apply_patch is untested (lines may end up mixed), and a file with any CRLF line is rewritten as all-CRLF.
 - A compact program cannot write .git, .claude, .codex, .mcp.json, .env*, .ssh, anything starting with .git (.github, .gitmodules ...), .aws, .gnupg, .vscode, .husky, .devcontainer, .npmrc, .netrc, .pypirc, .docker or .kube paths, and it cannot use paths like ./a.py or a//b.py. Use a normal edit for those. A program wrapped in a code fence or indented is rejected with an error rather than written.
