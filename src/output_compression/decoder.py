@@ -138,6 +138,8 @@ class Decoder:
                 raise CFError(f"%rm of unknown file {path!r}", ln)
             if path in self._rm:
                 raise CFError(f"%rm of {path!r} twice", ln)
+            if path in self._new or path in self._edits:
+                raise CFError(f"%rm of {path!r}, which this stream also writes", ln)
             self._rm.append(path)
             self.completed.append(Op("rm", path, ln))
         elif word in ("rep", "del", "ins"):
@@ -163,6 +165,8 @@ class Decoder:
     def _open(self, op: Op, extra) -> None:
         if op.kind == "new" and (op.path in self._new or op.path in self._edits):
             raise CFError(f"%new {op.path!r}: file already written in this stream", op.lineno)
+        if op.kind == "new" and op.path in self._rm:
+            raise CFError(f"%new {op.path!r}, which this stream also removes (use %new alone to overwrite)", op.lineno)
         if op.kind in ("rep", "ins") and op.path in self._new:
             raise CFError(f"edit of {op.path!r}, which this stream also created", op.lineno)
         self._cur, self._cur_edit = op, extra

@@ -133,3 +133,29 @@ def test_symlinked_config_file_keeps_its_link(tmp_path):
     assert link.is_symlink() and "output_compression.hooks" in real.read_text()
     sc.hooks_uninstall(link, stamp="20261127-130000")
     assert link.is_symlink() and json.loads(real.read_text()) == {"model": "x"}
+
+
+# ---- Opus review: %rm combined with a write of the same file -------------------------------------
+@pytest.mark.parametrize("prog", [
+    "%rm a.py\n%new a.py\nX\n%end\n",          # rm then new: would have been written, then deleted
+    "%new a.py\nX\n%end\n%rm a.py\n",          # new then rm
+    "%rep a.py ~b\nB\n%end\n%rm a.py\n",       # edit then rm: inconsistent Update + Delete patch
+])
+def test_rm_and_write_same_file_rejected(tmp_path, prog):
+    from output_compression.decoder import CFError
+    (tmp_path / "a.py").write_text("a\nb\nc\n")
+    ws = Workspace(tmp_path)
+    with pytest.raises(CFError):
+        ws.plan(prog)
+    with pytest.raises(CFError):
+        ws.apply_program(prog)
+    assert (tmp_path / "a.py").read_text() == "a\nb\nc\n"
+
+
+def test_rm_alone_and_new_alone_still_work(tmp_path):
+    (tmp_path / "a.py").write_text("a\n")
+    ws = Workspace(tmp_path)
+    ws.apply_program("%new a.py\nX\n%end\n")
+    assert (tmp_path / "a.py").read_text() == "X\n"
+    ws.apply_program("%rm a.py\n")
+    assert not (tmp_path / "a.py").exists()

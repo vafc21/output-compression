@@ -26,7 +26,7 @@ SEL (selector) is one of
 
 ## Errors (decoder rejects, nothing is applied)
 unknown op / macro, wrong macro arg count, anchor not found or not unique, line range outside the file,
-`%cp` range outside its file, overlapping edits to one file, missing `%end`, text outside a block.
+`%cp` range outside its file, overlapping edits to one file, `%rm` of a file the same program also writes or edits (use `%new` alone to overwrite), missing `%end`, text outside a block.
 
 ## Macro dictionary
 See `macros.py` (`dictionary_text()`); the benchmark prompt includes it verbatim. Summary:
