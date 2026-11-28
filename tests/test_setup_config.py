@@ -42,7 +42,7 @@ def test_install_merges_without_clobbering_and_backs_up(tmp_path):
     pre, post = (g for g in (doc["hooks"]["PreToolUse"][1], doc["hooks"]["PostToolUse"][0]))
     assert pre["matcher"] == post["matcher"] == "Write|Edit"
     h = pre["hooks"][0]
-    assert h["onFailure"] == "block" and h["type"] == "command" and h["command"].startswith(f'"{PY}" -m output_compression.hooks claude-pre')
+    assert "onFailure" not in h and h["type"] == "command" and h["command"].startswith(f'"{PY}" -m output_compression.hooks claude-pre')
     assert "onFailure" not in post["hooks"][0]
     assert len(ours(doc)) == 2
 
@@ -66,10 +66,14 @@ def test_reinstall_with_new_python_path_updates_in_place(tmp_path):
     assert len(ours(doc)) == 2 and all("/other/python" in h["command"] for h in ours(doc))
 
 
-def test_no_on_failure_option(tmp_path):
+def test_fail_open_no_onfailure_and_old_blocking_entry_is_replaced(tmp_path):
+    """Fail open: never onFailure "block"; a re-install rewrites an entry from an older, blocking install."""
     f = tmp_path / "settings.json"
-    sc.hooks_install("claude", f, PY, on_failure=False, stamp=STAMP)
-    assert "onFailure" not in json.loads(f.read_text())["hooks"]["PreToolUse"][0]["hooks"][0]
+    old = {"type": "command", "command": f'"{PY}" -m output_compression.hooks claude-pre', "timeout": 30, "onFailure": "block"}
+    f.write_text(json.dumps({"hooks": {"PreToolUse": [{"matcher": "Write|Edit", "hooks": [old]}]}}))
+    assert sc.main(["hooks-install", "--kind", "claude", "--file", str(f), "--python", PY, "--no-on-failure",
+                    "--stamp", STAMP]) == 0   # the old flag is still accepted (no-op)
+    assert all("onFailure" not in h for h in ours(json.loads(f.read_text())))
 
 
 def test_uninstall_removes_only_ours(tmp_path):

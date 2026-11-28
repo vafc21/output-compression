@@ -42,7 +42,7 @@ sequenceDiagram
 
 | Hook | Matcher | Handler | What it does |
 |---|---|---|---|
-| PreToolUse | `Write\|Edit` | python -m output_compression.hooks claude-pre (timeout 30, onFailure "block") | If Write content or Edit new_string is CF: decode, return hookSpecificOutput.updatedInput. Otherwise print nothing, exit 0. |
+| PreToolUse | `Write\|Edit` | python -m output_compression.hooks claude-pre (timeout 30; no onFailure, so it fails open) | If Write content or Edit new_string is CF: decode, return hookSpecificOutput.updatedInput. Otherwise print nothing, exit 0. |
 | PostToolUse | `Write\|Edit` | python -m output_compression.hooks claude-post (timeout 30) | Adds the unified diff as hookSpecificOutput.additionalContext; if tool_response is a plain string also sets updatedToolOutput. |
 
 Bash is not hooked. The command is the venv python of the install, so no system site-packages are needed.
@@ -51,9 +51,9 @@ Rules the code follows (all from the Claude Code hooks page):
 - updatedInput replaces the whole input object, so unchanged fields (file_path, replace_all) are copied over.
 - No permissionDecision is returned on a rewrite, so the user's normal permission flow still decides, on the expanded input.
 - A deny is a hookSpecificOutput.permissionDecision = "deny" JSON answer with exit code 0. The script also exits 0 when the input is not CF.
-- If the Pre script itself crashes or cannot read its input it exits 2, which blocks the call on every Claude Code version (exit 1 would not block on versions before onFailure existed). Consequence: a broken venv blocks every Write and Edit until the installer is re-run or --uninstall is used (uninstall runs on the system python).
+- **Fail open (the hook never locks you out of editing).** The script always exits 0 and never uses exit 2. If it cannot read its input, or crashes, it prints a one-line note to stderr and gives no answer, so the Write/Edit goes ahead unchanged. The one exception: if the crashed call carries a CF program, it still answers "deny", so a raw program is never written by a hook that half-ran.
 - Auto mode: when a hook returns updatedInput without a permissionDecision, the Claude Code docs say auto mode can deny the changed call ("a hook changed this call's input after auto mode reviewed it"); the model can then repeat the call. Not tested here.
-- onFailure "block" (Claude Code 2.1.295+) makes a crash or timeout block the call instead of letting raw compact text be written as the file. The installer checks the version and warns (and omits the field) on older versions.
+- No onFailure "block" (changed from the first version). With "block", a missing or broken venv python would have blocked every Write and Edit. Without it, a hook that cannot start (missing python), errors or times out is a non-blocking error in Claude Code: the call goes ahead unchanged. **Trade-off:** if the hook is not running at all and the model sends a CF program, Claude Code writes that raw program into the file. Two guards: the instruction snippet tells the model that every compact edit is followed by an "output-compression expanded your compact program" note, and to redo the file with a normal edit if that note is missing; and `./install.sh --check` tests the whole chain (and the installer runs it at the end). A re-install replaces an older entry that still has onFailure "block".
 - PostToolUse updatedToolOutput must match the tool's output shape and is ignored for built-in tools otherwise, so it is only used when the result is a plain string. The diff always goes in additionalContext, which has no shape rule.
 - The Pre hook hands the diff to the Post hook through a small file named by tool_use_id under ~/.local/share/output-compression/state (override: OUTPUT_COMPRESSION_STATE_DIR); entries older than a day are dropped.
 
@@ -72,7 +72,7 @@ Write vs Edit:
 Codex notes:
 - The Pre hook returns permissionDecision "allow" together with updatedInput, as the docs require. The docs do not say whether "allow" skips the approval prompt; protected paths are refused by the hook itself regardless.
 - New or changed hooks must be reviewed and trusted in /hooks before they run.
-- The Codex docs say a PreToolUse error, timeout or malformed response can let the tool run, and there is no onFailure field. The script exits 2 when it crashes (which Codex documents as a block), but a timeout or a failure to start (for example a missing venv python) can still let raw CF reach apply_patch, which should reject it as an invalid patch; not verified.
+- Fail open, as on Claude Code: the script always exits 0. The Codex docs say a PreToolUse error, timeout or malformed response can let the tool run (there is no onFailure field), so a broken hook never blocks normal patches. If the hook cannot run, a raw CF program reaches apply_patch, which should reject it as an invalid patch (it is not a "*** Begin Patch" body); not verified live.
 - Whether a Codex model can emit non-patch text into apply_patch at all (some setups constrain that tool's input by grammar) is not documented here and not tested. The Codex path was written from the docs only; Codex was not installed on the build machine.
 - Codex MCP: paste integrations/codex/mcp-snippet.toml into config.toml if wanted; the installer does not edit TOML.
 
@@ -83,6 +83,10 @@ Arguments: program (string), dry_run (bool). Applies atomically under the server
 (or OUTPUT_COMPRESSION_ROOT) and returns the summary plus the unified diff as the tool result, which is the cleanest
 way to get the normal form back into the model's context. Errors come back as isError results; nothing is written.
 Register it for Claude Code with ./install.sh --with-mcp (runs claude mcp add --scope user).
+
+## Health check
+
+`./install.sh --check` (alias `--doctor`, src/output_compression/doctor.py) runs on the system python, so it works when the venv is broken. It checks that the venv python imports the package, that both hook entries are present for each configured tool and point at that python (and flags an old onFailure "block" entry), that the instruction blocks are present, and then runs the installed hook command on a tiny program in a temporary folder: CF is expanded, a normal edit passes through untouched, a broken program is refused. Exit 0 if healthy, 1 with a fix list otherwise. It never touches your project files.
 
 ## Safety checks (src/output_compression/apply.py)
 

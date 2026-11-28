@@ -29,3 +29,4 @@ def new_name(x):
 How to send it in Codex:
 - Call apply_patch with the CF program as the whole patch text (the hook rewrites it into a real "*** Begin Patch" body). It may touch several files, create, change and delete them. If the program is wrong, nothing is applied and you are told why; then send a normal apply_patch.
 - Normal "*** Begin Patch" patches are passed through unchanged.
+- Safety check: after a compact edit you get a note starting "output-compression expanded your compact program". If that note is missing, the hook is not running and the file may now hold the raw % program: rewrite that file with a normal edit and use only normal edits for the rest of the session.

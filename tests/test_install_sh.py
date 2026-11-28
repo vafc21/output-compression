@@ -106,7 +106,7 @@ def test_full_cycle_install_twice_uninstall(box):
     for f in (box.settings, box.hooks):
         entries = ours(f)
         assert len(entries) == 2 and all(h["command"].startswith(f'"{vpy}" -m output_compression.hooks') for h in entries)
-    assert ours(box.settings)[0].get("onFailure") == "block"
+    assert all("onFailure" not in h for h in ours(box.settings))   # fail open
     assert box.claude_md.read_text().startswith("# fictional notes") and "output-compression:begin" in box.claude_md.read_text()
     assert "output-compression:begin" in box.agents.read_text()
     backups = sorted(p.name for p in box.home.rglob("*.bak-output-compression-*"))
@@ -175,9 +175,9 @@ def test_neither_tool_installs_package_only(box):
     assert (box.data / "venv" / "bin" / "python").exists() and not box.settings.exists()
 
 
-def test_old_claude_gets_a_warning_and_no_onfailure(box):
+def test_old_claude_version_installs_fine(box):
     r = box.run("--claude-only", version="2.1.200 (Claude Code)")
-    assert r.returncode == 0 and "older than 2.1.295" in r.stderr
+    assert r.returncode == 0, r.stdout + r.stderr
     assert "onFailure" not in ours(box.settings)[0]
 
 

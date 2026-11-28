@@ -6,7 +6,7 @@ Everything here is marker based. Our hook handlers are recognised by the text
 config file is left exactly as the user wrote it (values and keys; JSON whitespace is normalised).
 
 CLI (used by install.sh):
-  python -m output_compression.setup_config hooks-install   --kind claude|codex --file F --python PY [--no-on-failure]
+  python -m output_compression.setup_config hooks-install   --kind claude|codex --file F --python PY
   python -m output_compression.setup_config hooks-uninstall --file F
   python -m output_compression.setup_config md-install     --file F --snippet S
   python -m output_compression.setup_config md-uninstall   --file F
@@ -42,12 +42,15 @@ def hook_command(python: str, name: str) -> str:
     return f"{_q(python)} -m {MARKER} {name}"
 
 
-def desired_hooks(kind: str, python: str, on_failure: bool = True) -> dict:
-    """{event: (matcher, handler)} for one CLI."""
+def desired_hooks(kind: str, python: str) -> dict:
+    """{event: (matcher, handler)} for one CLI.
+
+    Fail-open on purpose: no onFailure "block". If the hook cannot start (missing venv python) or times out,
+    the edit goes ahead unchanged instead of every Write/Edit being blocked. A re-install replaces an older
+    entry that still had onFailure "block".
+    """
     if kind == "claude":
         pre = {"type": "command", "command": hook_command(python, "claude-pre"), "timeout": 30}
-        if on_failure:
-            pre["onFailure"] = "block"   # a crashed/timed-out decoder must not let raw compact text be written
         post = {"type": "command", "command": hook_command(python, "claude-post"), "timeout": 30}
         return {"PreToolUse": ("Write|Edit", pre), "PostToolUse": ("Write|Edit", post)}
     if kind == "codex":
@@ -263,10 +266,10 @@ def _dump(doc: dict) -> str:
 
 # ---- commands --------------------------------------------------------------------------------
 
-def hooks_install(kind, file, python, on_failure=True, dry_run=False, stamp=None, manifest=None) -> str:
+def hooks_install(kind, file, python, dry_run=False, stamp=None, manifest=None) -> str:
     path = Path(file)
     doc = _load_json(path)
-    merge_hooks(doc, desired_hooks(kind, python, on_failure))
+    merge_hooks(doc, desired_hooks(kind, python))
     return write_text(path, _dump(doc), stamp or stamp_now(), dry_run, manifest)
 
 
@@ -316,7 +319,7 @@ def main(argv=None) -> int:
     common(p)
     p.add_argument("--kind", required=True, choices=["claude", "codex"])
     p.add_argument("--python", required=True)
-    p.add_argument("--no-on-failure", action="store_true")
+    p.add_argument("--no-on-failure", action="store_true", help=argparse.SUPPRESS)   # no-op, kept for old callers
     p = sub.add_parser("hooks-uninstall")
     common(p)
     p = sub.add_parser("md-install")
@@ -342,7 +345,7 @@ def main(argv=None) -> int:
             print(_manifest_load(a.manifest).get(a.key, ""))
             return 0
         if a.cmd == "hooks-install":
-            msg = hooks_install(a.kind, a.file, a.python, not a.no_on_failure, a.dry_run, a.stamp, a.manifest)
+            msg = hooks_install(a.kind, a.file, a.python, a.dry_run, a.stamp, a.manifest)
         elif a.cmd == "hooks-uninstall":
             msg = hooks_uninstall(a.file, a.dry_run, a.stamp, a.manifest)
         elif a.cmd == "md-install":
@@ -351,6 +354,15 @@ def main(argv=None) -> int:
             msg = md_uninstall(a.file, a.dry_run, a.stamp, a.manifest)
     except ConfigError as e:
         print(f"error: {e}", file=sys.stderr)
+        return 2
+    except UnicodeDecodeError as e:
+        print(f"error: {getattr(a, 'file', '')} is not UTF-8 text ({e.reason}); not touching it. "
+              "Fix or move the file, then run ./install.sh again.", file=sys.stderr)
+        return 2
+    except OSError as e:
+        print(f"error: could not read or write {e.filename or getattr(a, 'file', '')}: {e.strerror or e}. "
+              "Check that the file and its folder belong to you and are writable, then run ./install.sh again.",
+              file=sys.stderr)
         return 2
     print(msg)
     return 0

@@ -8,8 +8,7 @@
           {
             "type": "command",
             "command": "\"$HOME/.local/share/output-compression/venv/bin/python\" -m output_compression.hooks claude-pre",
-            "timeout": 30,
-            "onFailure": "block"
+            "timeout": 30
           }
         ]
       }

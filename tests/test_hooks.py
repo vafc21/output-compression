@@ -162,9 +162,10 @@ def test_claude_write_program_must_target_its_own_file(project):
     assert hso(out)["permissionDecision"] == "deny"
 
 
-def test_claude_unreadable_stdin_exits_nonzero_so_on_failure_block_applies(project):
-    assert run_hook("claude-pre", "this is not json")[0] == 2
-    assert run_hook("claude-pre", "[1, 2]")[0] == 2
+def test_claude_unreadable_stdin_fails_open(project):
+    # fail open: unreadable input must not block the edit (exit 0, no answer = call goes ahead unchanged)
+    assert run_hook("claude-pre", "this is not json") == (0, None)
+    assert run_hook("claude-pre", "[1, 2]") == (0, None)
 
 
 def test_unknown_hook_name_is_a_usage_error():
@@ -272,4 +273,4 @@ def test_hook_as_a_subprocess(project, tmp_path):
     assert (r.returncode, r.stdout, r.stderr) == (0, "", "")
     r = subprocess.run([sys.executable, "-m", "output_compression.hooks", "claude-pre"], input="garbage",
                        capture_output=True, text=True, env=env, timeout=30)
-    assert r.returncode == 2 and "cannot read hook input" in r.stderr
+    assert r.returncode == 0 and r.stdout == "" and "letting the tool call go ahead" in r.stderr

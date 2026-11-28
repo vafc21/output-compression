@@ -31,3 +31,4 @@ How to send it in Claude Code:
 - Several files, deletes, or a file you did not Read: call the apply_compact MCP tool (mcp__output-compression__apply_compact) with the program, if it is listed; otherwise one Write per file.
 - Edit: the program may also go in new_string (old_string can be any text) for ONE file; if Edit complains, use Write.
 - Plain code, normal edits and patches are untouched by the hook; you can mix them freely.
+- Safety check: after a compact edit you get a note starting "output-compression expanded your compact program". If that note is missing, the hook is not running and the file may now hold the raw % program: rewrite that file with a normal edit and use only normal edits for the rest of the session.

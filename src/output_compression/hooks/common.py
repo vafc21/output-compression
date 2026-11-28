@@ -76,6 +76,17 @@ def deny_reason(err: Exception) -> str:
     )
 
 
+def deny_output(err: Exception) -> dict:
+    """PreToolUse answer that refuses a compact program (same shape for Claude Code and Codex)."""
+    return {
+        "hookSpecificOutput": {
+            "hookEventName": "PreToolUse",
+            "permissionDecision": "deny",
+            "permissionDecisionReason": deny_reason(err),
+        }
+    }
+
+
 def summarize(plan: Plan) -> str:
     kinds: dict = {}
     for c in plan.changed:
